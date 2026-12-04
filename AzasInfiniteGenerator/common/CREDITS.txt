@@ -1,0 +1,7 @@
+Aza's Infinite Generator by Azakaela Redfire (SageAzakaela).
+If you share this mod or build on its code, please credit Azakaela Redfire and link to the original project.
+Created from Azakaela's Infinite XYZ / Infinite Wilderness and Living Commons.
+Original tools: https://github.com/SageAzakaela/AZAS-MOD-TOOLS
+Project Zomboid, vanilla artwork and BuildingEd furniture definitions belong to The Indie Stone.
+The mod refers to native sprite identifiers. No game textures, vanilla building templates or dependency binaries are distributed.
+ZombieBuddy is required. The separate optional Hills renderer uses Viewpoint.

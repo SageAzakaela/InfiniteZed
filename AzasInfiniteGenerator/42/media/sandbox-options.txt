@@ -1,0 +1,2236 @@
+VERSION = 1,
+option AzasInfiniteGenerator.Seed
+{
+    type = string,
+    default = 12345,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Seed,
+}
+option AzasInfiniteGenerator.TerrainScale
+{
+    type = integer,
+    default = 60,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_TerrainScale,
+    min = 16,
+    max = 2048,
+}
+option AzasInfiniteGenerator.TerrainOctaves
+{
+    type = integer,
+    default = 6,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_TerrainOctaves,
+    min = 1,
+    max = 8,
+}
+option AzasInfiniteGenerator.TerrainPersistence
+{
+    type = double,
+    default = 0.5,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_TerrainPersistence,
+    min = 0.1,
+    max = 0.9,
+}
+option AzasInfiniteGenerator.TerrainLacunarity
+{
+    type = double,
+    default = 2.0,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_TerrainLacunarity,
+    min = 1.1,
+    max = 3,
+}
+option AzasInfiniteGenerator.Water
+{
+    type = double,
+    default = 0.25,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Water,
+    min = 0,
+    max = 0.65,
+}
+option AzasInfiniteGenerator.LevelWater
+{
+    type = boolean,
+    default = true,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_LevelWater,
+}
+option AzasInfiniteGenerator.DarkThreshold
+{
+    type = double,
+    default = 0.45,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_DarkThreshold,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.MediumThreshold
+{
+    type = double,
+    default = 0.7,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_MediumThreshold,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.LightThreshold
+{
+    type = double,
+    default = 0.8,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_LightThreshold,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.SandThreshold
+{
+    type = double,
+    default = 0.88,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_SandThreshold,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.BeachWidth
+{
+    type = integer,
+    default = 2,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_BeachWidth,
+    min = 0,
+    max = 8,
+}
+option AzasInfiniteGenerator.Warp
+{
+    type = double,
+    default = 8.0,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Warp,
+    min = 0,
+    max = 128,
+}
+option AzasInfiniteGenerator.WarpScale
+{
+    type = integer,
+    default = 100,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_WarpScale,
+    min = 16,
+    max = 2048,
+}
+option AzasInfiniteGenerator.Rotation
+{
+    type = double,
+    default = 0.0,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Rotation,
+    min = -360,
+    max = 360,
+}
+option AzasInfiniteGenerator.OffsetX
+{
+    type = integer,
+    default = 0,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_OffsetX,
+    min = -64000,
+    max = 64000,
+}
+option AzasInfiniteGenerator.OffsetY
+{
+    type = integer,
+    default = 0,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_OffsetY,
+    min = -64000,
+    max = 64000,
+}
+option AzasInfiniteGenerator.EdgeRagging
+{
+    type = boolean,
+    default = true,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_EdgeRagging,
+}
+option AzasInfiniteGenerator.Erosion
+{
+    type = boolean,
+    default = true,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Erosion,
+}
+option AzasInfiniteGenerator.Speckle
+{
+    type = double,
+    default = 0.006,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Speckle,
+    min = 0,
+    max = 0.1,
+}
+option AzasInfiniteGenerator.TerrainLayers
+{
+    type = string,
+    default = ,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_TerrainLayers,
+}
+option AzasInfiniteGenerator.Vegetation
+{
+    type = boolean,
+    default = true,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Vegetation,
+}
+option AzasInfiniteGenerator.VegetationMode
+{
+    type = enum,
+    default = 3,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationMode,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.VegetationScale
+{
+    type = integer,
+    default = 50,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationScale,
+    min = 16,
+    max = 2048,
+}
+option AzasInfiniteGenerator.VegetationOctaves
+{
+    type = integer,
+    default = 5,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationOctaves,
+    min = 1,
+    max = 8,
+}
+option AzasInfiniteGenerator.VegetationPersistence
+{
+    type = double,
+    default = 0.55,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationPersistence,
+    min = 0.1,
+    max = 0.9,
+}
+option AzasInfiniteGenerator.VegetationLacunarity
+{
+    type = double,
+    default = 2.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationLacunarity,
+    min = 1.1,
+    max = 3,
+}
+option AzasInfiniteGenerator.MixedWetness
+{
+    type = double,
+    default = 0.5,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_MixedWetness,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.CoverBias
+{
+    type = double,
+    default = 0.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_CoverBias,
+    min = -0.5,
+    max = 0.5,
+}
+option AzasInfiniteGenerator.Trees
+{
+    type = double,
+    default = 1.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Trees,
+    min = 0,
+    max = 2,
+}
+option AzasInfiniteGenerator.TreeSpacing
+{
+    type = integer,
+    default = 3,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_TreeSpacing,
+    min = 1,
+    max = 6,
+}
+option AzasInfiniteGenerator.TreeLayout
+{
+    type = enum,
+    default = 2,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_TreeLayout,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.TreeNeighbors
+{
+    type = integer,
+    default = 2,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_TreeNeighbors,
+    min = 0,
+    max = 3,
+}
+option AzasInfiniteGenerator.ForestPatchiness
+{
+    type = double,
+    default = 0.7,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_ForestPatchiness,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.ForestAge
+{
+    type = integer,
+    default = 60,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_ForestAge,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.ForestAgeMix
+{
+    type = integer,
+    default = 55,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_ForestAgeMix,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.TreeMinSize
+{
+    type = enum,
+    default = 2,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_TreeMinSize,
+    numValues = 5,
+}
+option AzasInfiniteGenerator.TreeMaxSize
+{
+    type = enum,
+    default = 4,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_TreeMaxSize,
+    numValues = 5,
+}
+option AzasInfiniteGenerator.SaplingShare
+{
+    type = double,
+    default = 0.12,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_SaplingShare,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.JumboTrees
+{
+    type = double,
+    default = 0.08,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_JumboTrees,
+    min = 0,
+    max = 0.8,
+}
+option AzasInfiniteGenerator.BiomeScale
+{
+    type = integer,
+    default = 180,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_BiomeScale,
+    min = 96,
+    max = 4096,
+}
+option AzasInfiniteGenerator.Temperature
+{
+    type = double,
+    default = 0.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Temperature,
+    min = -1,
+    max = 1,
+}
+option AzasInfiniteGenerator.Moisture
+{
+    type = double,
+    default = 0.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Moisture,
+    min = -1,
+    max = 1,
+}
+option AzasInfiniteGenerator.Plants
+{
+    type = double,
+    default = 1.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Plants,
+    min = 0,
+    max = 2,
+}
+option AzasInfiniteGenerator.Bushes
+{
+    type = double,
+    default = 1.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Bushes,
+    min = 0,
+    max = 2,
+}
+option AzasInfiniteGenerator.Flowers
+{
+    type = double,
+    default = 1.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Flowers,
+    min = 0,
+    max = 3,
+}
+option AzasInfiniteGenerator.Leaves
+{
+    type = double,
+    default = 1.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Leaves,
+    min = 0,
+    max = 3,
+}
+option AzasInfiniteGenerator.Rocks
+{
+    type = double,
+    default = 1.0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_Rocks,
+    min = 0,
+    max = 3,
+}
+option AzasInfiniteGenerator.VegetationLayers
+{
+    type = string,
+    default = 1|0.45|70|4|0.55|2|0|1013|0;2|0.58|60|4|0.55|2|0|2026|6;3|0.62|55|5|0.55|2|0|3039|3;4|0.72|55|5|0.55|2|0|4052|1;5|0.8|50|5|0.55|2|0|5065|1;6|0.86|48|4|0.55|2|0|6078|6,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationLayers,
+}
+option AzasInfiniteGenerator.Roads
+{
+    type = boolean,
+    default = true,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_Roads,
+}
+option AzasInfiniteGenerator.RoadStyle
+{
+    type = enum,
+    default = 1,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadStyle,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.RoadAngles
+{
+    type = enum,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadAngles,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.RoadSpacing
+{
+    type = integer,
+    default = 512,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadSpacing,
+    min = 256,
+    max = 4096,
+}
+option AzasInfiniteGenerator.RoadWidth
+{
+    type = integer,
+    default = 5,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadWidth,
+    min = 2,
+    max = 12,
+}
+option AzasInfiniteGenerator.SideRoadWidth
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideRoadWidth,
+    min = 1,
+    max = 8,
+}
+option AzasInfiniteGenerator.SideBranches
+{
+    type = integer,
+    default = 3,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideBranches,
+    min = 0,
+    max = 8,
+}
+option AzasInfiniteGenerator.BranchLength
+{
+    type = integer,
+    default = 90,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_BranchLength,
+    min = 20,
+    max = 256,
+}
+option AzasInfiniteGenerator.RoadBend
+{
+    type = double,
+    default = 0.4,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadBend,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.HillModel
+{
+    type = enum,
+    default = 2,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillModel,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.LocalTerrain
+{
+    type = boolean,
+    default = true,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_LocalTerrain,
+}
+option AzasInfiniteGenerator.Hills
+{
+    type = double,
+    default = 12.0,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_Hills,
+    min = 0,
+    max = 96,
+}
+option AzasInfiniteGenerator.HillScale
+{
+    type = integer,
+    default = 320,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillScale,
+    min = 64,
+    max = 2048,
+}
+option AzasInfiniteGenerator.HillContrast
+{
+    type = double,
+    default = 1.4,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillContrast,
+    min = 0.5,
+    max = 3,
+}
+option AzasInfiniteGenerator.HillRoughness
+{
+    type = double,
+    default = 0.1,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillRoughness,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.HillRidges
+{
+    type = double,
+    default = 0.4,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillRidges,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.HillValleys
+{
+    type = double,
+    default = 0.4,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillValleys,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.HillMeander
+{
+    type = double,
+    default = 0.7,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillMeander,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.HillStatus
+{
+    type = boolean,
+    default = false,
+    page = AIGHills,
+    translation = AzasInfiniteGenerator_HillStatus,
+}
+option AzasInfiniteGenerator.WildZombies
+{
+    type = double,
+    default = 0.0002,
+    page = AIGSurvival,
+    translation = AzasInfiniteGenerator_WildZombies,
+    min = 0,
+    max = 0.01,
+}
+option AzasInfiniteGenerator.StarterKit
+{
+    type = boolean,
+    default = true,
+    page = AIGSurvival,
+    translation = AzasInfiniteGenerator_StarterKit,
+}
+option AzasInfiniteGenerator.Revision
+{
+    type = integer,
+    default = 2,
+    page = AIGTerrain,
+    translation = AzasInfiniteGenerator_Revision,
+    min = 1,
+    max = 2,
+}
+option AzasInfiniteGenerator.VegetationRotation
+{
+    type = integer,
+    default = 0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationRotation,
+    min = -360,
+    max = 360,
+}
+option AzasInfiniteGenerator.VegetationOffsetX
+{
+    type = integer,
+    default = 0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationOffsetX,
+    min = -64000,
+    max = 64000,
+}
+option AzasInfiniteGenerator.VegetationOffsetY
+{
+    type = integer,
+    default = 0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationOffsetY,
+    min = -64000,
+    max = 64000,
+}
+option AzasInfiniteGenerator.VegetationWarp
+{
+    type = double,
+    default = 0,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_VegetationWarp,
+    min = 0,
+    max = 128,
+}
+option AzasInfiniteGenerator.RespectTerrain
+{
+    type = boolean,
+    default = true,
+    page = AIGVegetation,
+    translation = AzasInfiniteGenerator_RespectTerrain,
+}
+option AzasInfiniteGenerator.RoadFollowHills
+{
+    type = boolean,
+    default = true,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadFollowHills,
+}
+option AzasInfiniteGenerator.RoadMaxSlope
+{
+    type = integer,
+    default = 25,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadMaxSlope,
+    min = 5,
+    max = 100,
+}
+option AzasInfiniteGenerator.RoadSlopePenalty
+{
+    type = double,
+    default = 6,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadSlopePenalty,
+    min = 0,
+    max = 12,
+}
+option AzasInfiniteGenerator.RoadPlanner
+{
+    type = enum,
+    default = 1,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadPlanner,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.RoadHierarchy
+{
+    type = boolean,
+    default = true,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadHierarchy,
+}
+option AzasInfiniteGenerator.RoadAvoidTrees
+{
+    type = boolean,
+    default = true,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadAvoidTrees,
+}
+option AzasInfiniteGenerator.RoadSeed
+{
+    type = integer,
+    default = 0,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadSeed,
+    min = -1000000,
+    max = 1000000,
+}
+option AzasInfiniteGenerator.RoadPathGrid
+{
+    type = integer,
+    default = 12,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadPathGrid,
+    min = 4,
+    max = 32,
+}
+option AzasInfiniteGenerator.RoadMaxCost
+{
+    type = double,
+    default = 3,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadMaxCost,
+    min = 0.5,
+    max = 10,
+}
+option AzasInfiniteGenerator.HighwayCount
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_HighwayCount,
+    min = 0,
+    max = 6,
+}
+option AzasInfiniteGenerator.HighwayWidth
+{
+    type = integer,
+    default = 8,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_HighwayWidth,
+    min = 1,
+    max = 14,
+}
+option AzasInfiniteGenerator.HighwayMinLength
+{
+    type = integer,
+    default = 140,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_HighwayMinLength,
+    min = 12,
+    max = 512,
+}
+option AzasInfiniteGenerator.HighwayMaxLength
+{
+    type = integer,
+    default = 260,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_HighwayMaxLength,
+    min = 12,
+    max = 768,
+}
+option AzasInfiniteGenerator.HighwaySnap
+{
+    type = integer,
+    default = 9,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_HighwaySnap,
+    min = 1,
+    max = 24,
+}
+option AzasInfiniteGenerator.HighwayAngles
+{
+    type = enum,
+    default = 1,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_HighwayAngles,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.MajorCount
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MajorCount,
+    min = 0,
+    max = 6,
+}
+option AzasInfiniteGenerator.MajorWidth
+{
+    type = integer,
+    default = 5,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MajorWidth,
+    min = 1,
+    max = 14,
+}
+option AzasInfiniteGenerator.MajorMinLength
+{
+    type = integer,
+    default = 100,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MajorMinLength,
+    min = 12,
+    max = 512,
+}
+option AzasInfiniteGenerator.MajorMaxLength
+{
+    type = integer,
+    default = 190,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MajorMaxLength,
+    min = 12,
+    max = 768,
+}
+option AzasInfiniteGenerator.MajorSnap
+{
+    type = integer,
+    default = 6,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MajorSnap,
+    min = 1,
+    max = 24,
+}
+option AzasInfiniteGenerator.MajorAngles
+{
+    type = enum,
+    default = 1,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MajorAngles,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.MainCount
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MainCount,
+    min = 0,
+    max = 6,
+}
+option AzasInfiniteGenerator.MainWidth
+{
+    type = integer,
+    default = 4,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MainWidth,
+    min = 1,
+    max = 14,
+}
+option AzasInfiniteGenerator.MainMinLength
+{
+    type = integer,
+    default = 75,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MainMinLength,
+    min = 12,
+    max = 512,
+}
+option AzasInfiniteGenerator.MainMaxLength
+{
+    type = integer,
+    default = 150,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MainMaxLength,
+    min = 12,
+    max = 768,
+}
+option AzasInfiniteGenerator.MainSnap
+{
+    type = integer,
+    default = 6,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MainSnap,
+    min = 1,
+    max = 24,
+}
+option AzasInfiniteGenerator.MainAngles
+{
+    type = enum,
+    default = 1,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_MainAngles,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.SideCount
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideCount,
+    min = 0,
+    max = 6,
+}
+option AzasInfiniteGenerator.SideWidth
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideWidth,
+    min = 1,
+    max = 14,
+}
+option AzasInfiniteGenerator.SideMinLength
+{
+    type = integer,
+    default = 45,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideMinLength,
+    min = 12,
+    max = 512,
+}
+option AzasInfiniteGenerator.SideMaxLength
+{
+    type = integer,
+    default = 95,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideMaxLength,
+    min = 12,
+    max = 768,
+}
+option AzasInfiniteGenerator.SideSnap
+{
+    type = integer,
+    default = 3,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideSnap,
+    min = 1,
+    max = 24,
+}
+option AzasInfiniteGenerator.SideAngles
+{
+    type = enum,
+    default = 1,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_SideAngles,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Floor1
+{
+    type = string,
+    default = ,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_Floor1,
+}
+option AzasInfiniteGenerator.Floor2
+{
+    type = string,
+    default = ,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_Floor2,
+}
+option AzasInfiniteGenerator.Floor3
+{
+    type = string,
+    default = ,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_Floor3,
+}
+option AzasInfiniteGenerator.Floor4
+{
+    type = string,
+    default = ,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_Floor4,
+}
+option AzasInfiniteGenerator.Floor5
+{
+    type = string,
+    default = ,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_Floor5,
+}
+option AzasInfiniteGenerator.Floor6
+{
+    type = string,
+    default = ,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_Floor6,
+}
+option AzasInfiniteGenerator.RoadSurface
+{
+    type = enum,
+    default = 1,
+    page = AIGPalette,
+    translation = AzasInfiniteGenerator_RoadSurface,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Details
+{
+    type = boolean,
+    default = true,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_Details,
+}
+option AzasInfiniteGenerator.DetailDensity
+{
+    type = double,
+    default = 1,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailDensity,
+    min = 0,
+    max = 3,
+}
+option AzasInfiniteGenerator.DetailScale
+{
+    type = integer,
+    default = 55,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailScale,
+    min = 8,
+    max = 256,
+}
+option AzasInfiniteGenerator.DetailCluster
+{
+    type = integer,
+    default = 2,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailCluster,
+    min = 1,
+    max = 6,
+}
+option AzasInfiniteGenerator.DetailFlowers
+{
+    type = double,
+    default = 0.025,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailFlowers,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailLeaves
+{
+    type = double,
+    default = 0.05,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailLeaves,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailTwigs
+{
+    type = double,
+    default = 0.025,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailTwigs,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailPapers
+{
+    type = double,
+    default = 0.02,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailPapers,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailTrash
+{
+    type = double,
+    default = 0.015,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailTrash,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailCracks
+{
+    type = double,
+    default = 0.02,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailCracks,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailBlood
+{
+    type = double,
+    default = 0,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailBlood,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DetailSprouts
+{
+    type = double,
+    default = 0.015,
+    page = AIGDetails,
+    translation = AzasInfiniteGenerator_DetailSprouts,
+    min = 0,
+    max = 0.3,
+}
+option AzasInfiniteGenerator.DesignVariation
+{
+    type = integer,
+    default = 0,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_DesignVariation,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Design1
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design1,
+}
+option AzasInfiniteGenerator.Design2
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design2,
+}
+option AzasInfiniteGenerator.Design3
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design3,
+}
+option AzasInfiniteGenerator.Design4
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design4,
+}
+option AzasInfiniteGenerator.Design5
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design5,
+}
+option AzasInfiniteGenerator.Design6
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design6,
+}
+option AzasInfiniteGenerator.Design7
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design7,
+}
+option AzasInfiniteGenerator.Design8
+{
+    type = string,
+    default = ,
+    page = AIGDesign,
+    translation = AzasInfiniteGenerator_Design8,
+}
+option AzasInfiniteGenerator.Towns
+{
+    type = boolean,
+    default = false,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_Towns,
+}
+option AzasInfiniteGenerator.TownFrequency
+{
+    type = double,
+    default = 0.7,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownFrequency,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.TownSpacing
+{
+    type = integer,
+    default = 6,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownSpacing,
+    min = 4,
+    max = 16,
+}
+option AzasInfiniteGenerator.TownSizeMin
+{
+    type = integer,
+    default = 1,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownSizeMin,
+    min = 1,
+    max = 3,
+}
+option AzasInfiniteGenerator.TownSizeMax
+{
+    type = integer,
+    default = 2,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownSizeMax,
+    min = 1,
+    max = 3,
+}
+option AzasInfiniteGenerator.TownConnections
+{
+    type = boolean,
+    default = true,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownConnections,
+}
+option AzasInfiniteGenerator.Town_BlockMin
+{
+    type = integer,
+    default = 80,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_BlockMin,
+    min = 56,
+    max = 256,
+}
+option AzasInfiniteGenerator.Town_BlockMax
+{
+    type = integer,
+    default = 128,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_BlockMax,
+    min = 56,
+    max = 256,
+}
+option AzasInfiniteGenerator.Town_LotsMin
+{
+    type = integer,
+    default = 6,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_LotsMin,
+    min = 1,
+    max = 12,
+}
+option AzasInfiniteGenerator.Town_LotsMax
+{
+    type = integer,
+    default = 10,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_LotsMax,
+    min = 1,
+    max = 12,
+}
+option AzasInfiniteGenerator.Town_LotMix
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_LotMix,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Town_Parks
+{
+    type = integer,
+    default = 5,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_Parks,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_FarmEvery
+{
+    type = integer,
+    default = 9,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_FarmEvery,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_AnimalFarms
+{
+    type = integer,
+    default = 25,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_AnimalFarms,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Cottages
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_Cottages,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_PairedHomes
+{
+    type = integer,
+    default = 5,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_PairedHomes,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Wilderness
+{
+    type = integer,
+    default = 20,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_Wilderness,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_NatureMin
+{
+    type = integer,
+    default = 1,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_NatureMin,
+    min = 1,
+    max = 5,
+}
+option AzasInfiniteGenerator.Town_NatureMax
+{
+    type = integer,
+    default = 5,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_NatureMax,
+    min = 1,
+    max = 5,
+}
+option AzasInfiniteGenerator.Town_Meadows
+{
+    type = integer,
+    default = 33,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_Meadows,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Lakes
+{
+    type = integer,
+    default = 33,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_Lakes,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_SettlementStyle
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_SettlementStyle,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_BusinessLots
+{
+    type = integer,
+    default = 25,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_BusinessLots,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_MixedLots
+{
+    type = integer,
+    default = 10,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_MixedLots,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_WidthMin
+{
+    type = integer,
+    default = 10,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_WidthMin,
+    min = 10,
+    max = 64,
+}
+option AzasInfiniteGenerator.Town_WidthMax
+{
+    type = integer,
+    default = 14,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_WidthMax,
+    min = 10,
+    max = 64,
+}
+option AzasInfiniteGenerator.Town_DepthMin
+{
+    type = integer,
+    default = 12,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_DepthMin,
+    min = 12,
+    max = 64,
+}
+option AzasInfiniteGenerator.Town_DepthMax
+{
+    type = integer,
+    default = 18,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_DepthMax,
+    min = 12,
+    max = 64,
+}
+option AzasInfiniteGenerator.Town_FloorsMin
+{
+    type = integer,
+    default = 1,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_FloorsMin,
+    min = 1,
+    max = 29,
+}
+option AzasInfiniteGenerator.Town_FloorsMax
+{
+    type = integer,
+    default = 2,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_FloorsMax,
+    min = 1,
+    max = 29,
+}
+option AzasInfiniteGenerator.Town_StoreyHeight
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_StoreyHeight,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.Town_RoomsMin
+{
+    type = integer,
+    default = 2,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoomsMin,
+    min = 0,
+    max = 48,
+}
+option AzasInfiniteGenerator.Town_RoomsMax
+{
+    type = integer,
+    default = 8,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoomsMax,
+    min = 0,
+    max = 48,
+}
+option AzasInfiniteGenerator.Town_RoomMin
+{
+    type = integer,
+    default = 3,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoomMin,
+    min = 3,
+    max = 12,
+}
+option AzasInfiniteGenerator.Town_RoomMax
+{
+    type = integer,
+    default = 6,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoomMax,
+    min = 3,
+    max = 16,
+}
+option AzasInfiniteGenerator.Town_CommercialMin
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_CommercialMin,
+    min = 0,
+    max = 29,
+}
+option AzasInfiniteGenerator.Town_CommercialMax
+{
+    type = integer,
+    default = 1,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_CommercialMax,
+    min = 0,
+    max = 29,
+}
+option AzasInfiniteGenerator.Town_CommercialPlacement
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_CommercialPlacement,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.Town_ShopMix
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_ShopMix,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Town_Bedrooms
+{
+    type = integer,
+    default = 55,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_Bedrooms,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Bathrooms
+{
+    type = integer,
+    default = 20,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_Bathrooms,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Balconies
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_Balconies,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_FireEscapes
+{
+    type = integer,
+    default = 33,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_FireEscapes,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Penthouses
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_Penthouses,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_RoofLounges
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoofLounges,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_RoofGardens
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoofGardens,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_RoofAwnings
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_RoofAwnings,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Exterior
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Exterior,
+    numValues = 6,
+}
+option AzasInfiniteGenerator.Town_Interior
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Interior,
+    numValues = 5,
+}
+option AzasInfiniteGenerator.Town_Floors
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Floors,
+    numValues = 5,
+}
+option AzasInfiniteGenerator.Town_Roofs
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Roofs,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Town_Roads
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Roads,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Town_Sidewalks
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Sidewalks,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.Town_RoadWidth
+{
+    type = integer,
+    default = 6,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_RoadWidth,
+    min = 4,
+    max = 12,
+}
+option AzasInfiniteGenerator.Town_SidewalkWidth
+{
+    type = integer,
+    default = 2,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_SidewalkWidth,
+    min = 1,
+    max = 4,
+}
+option AzasInfiniteGenerator.Town_FenceStyle
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_FenceStyle,
+    numValues = 5,
+}
+option AzasInfiniteGenerator.Town_Fences
+{
+    type = integer,
+    default = 85,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Fences,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Furniture
+{
+    type = integer,
+    default = 100,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Furniture,
+    min = 0,
+    max = 200,
+}
+option AzasInfiniteGenerator.Town_Decoration
+{
+    type = integer,
+    default = 100,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Decoration,
+    min = 0,
+    max = 200,
+}
+option AzasInfiniteGenerator.Town_Trees
+{
+    type = integer,
+    default = 100,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Trees,
+    min = 0,
+    max = 250,
+}
+option AzasInfiniteGenerator.Town_Planting
+{
+    type = integer,
+    default = 100,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Planting,
+    min = 0,
+    max = 250,
+}
+option AzasInfiniteGenerator.Town_Garages
+{
+    type = integer,
+    default = 35,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Garages,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Sheds
+{
+    type = integer,
+    default = 40,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Sheds,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Cars
+{
+    type = integer,
+    default = 85,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Cars,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Loot
+{
+    type = integer,
+    default = 100,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Loot,
+    min = 0,
+    max = 200,
+}
+option AzasInfiniteGenerator.Town_Stories
+{
+    type = integer,
+    default = 100,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Stories,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Overgrowth
+{
+    type = integer,
+    default = 25,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_Overgrowth,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Vines
+{
+    type = integer,
+    default = 18,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_Vines,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_VineHeight
+{
+    type = integer,
+    default = 3,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_VineHeight,
+    min = 1,
+    max = 12,
+}
+option AzasInfiniteGenerator.Town_Decay
+{
+    type = integer,
+    default = 15,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_Decay,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_StreetWear
+{
+    type = integer,
+    default = 15,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_StreetWear,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Trash
+{
+    type = integer,
+    default = 10,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_Trash,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_BarricadedBuildings
+{
+    type = integer,
+    default = 5,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_BarricadedBuildings,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_BarricadeCoverage
+{
+    type = integer,
+    default = 35,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_BarricadeCoverage,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_BrokenWindows
+{
+    type = integer,
+    default = 6,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_BrokenWindows,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_BrokenFurniture
+{
+    type = integer,
+    default = 4,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_BrokenFurniture,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_BurnedBuildings
+{
+    type = integer,
+    default = 0,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_BurnedBuildings,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_FullyBurned
+{
+    type = integer,
+    default = 20,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_FullyBurned,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_PartialBurn
+{
+    type = integer,
+    default = 35,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_PartialBurn,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Vermin
+{
+    type = integer,
+    default = 8,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_Vermin,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_VerminMax
+{
+    type = integer,
+    default = 3,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_VerminMax,
+    min = 1,
+    max = 8,
+}
+option AzasInfiniteGenerator.Town_VerminKind
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_wear,
+    translation = AzasInfiniteGenerator_Town_VerminKind,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.Town_Zombies
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Zombies,
+    numValues = 4,
+}
+option AzasInfiniteGenerator.Town_CalmRadius
+{
+    type = integer,
+    default = 160,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_CalmRadius,
+    min = 32,
+    max = 512,
+}
+option AzasInfiniteGenerator.TownShape
+{
+    type = enum,
+    default = 2,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownShape,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.TownEdgeVariation
+{
+    type = double,
+    default = 0.55,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownEdgeVariation,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.RoadEarthworks
+{
+    type = boolean,
+    default = true,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadEarthworks,
+}
+option AzasInfiniteGenerator.RoadShoulder
+{
+    type = integer,
+    default = 2,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_RoadShoulder,
+    min = 0,
+    max = 8,
+}
+option AzasInfiniteGenerator.EarthworkBlend
+{
+    type = integer,
+    default = 8,
+    page = AIGRoads,
+    translation = AzasInfiniteGenerator_EarthworkBlend,
+    min = 2,
+    max = 24,
+}
+option AzasInfiniteGenerator.LotEarthworks
+{
+    type = boolean,
+    default = true,
+    page = AIGLots,
+    translation = AzasInfiniteGenerator_LotEarthworks,
+}
+option AzasInfiniteGenerator.LotApron
+{
+    type = integer,
+    default = 3,
+    page = AIGLots,
+    translation = AzasInfiniteGenerator_LotApron,
+    min = 1,
+    max = 12,
+}
+option AzasInfiniteGenerator.TownLinkStyle
+{
+    type = enum,
+    default = 2,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownLinkStyle,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.TownLinkBend
+{
+    type = double,
+    default = 0.65,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_TownLinkBend,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.CompactTownReservations
+{
+    type = boolean,
+    default = true,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_CompactTownReservations,
+}
+option AzasInfiniteGenerator.Town_ParcelVariation
+{
+    type = integer,
+    default = 65,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_ParcelVariation,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_AccessCheck
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_AccessCheck,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_FarmLayout
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_FarmLayout,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_FarmDensity
+{
+    type = integer,
+    default = 95,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_FarmDensity,
+    min = 25,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Character
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Character,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_Theme
+{
+    type = enum,
+    default = 1,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Theme,
+    numValues = 7,
+}
+option AzasInfiniteGenerator.Town_Eccentricity
+{
+    type = integer,
+    default = 55,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Eccentricity,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Consistency
+{
+    type = integer,
+    default = 75,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Consistency,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_CommunalSpace
+{
+    type = integer,
+    default = 20,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_CommunalSpace,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Greenery
+{
+    type = integer,
+    default = 65,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Greenery,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Maintenance
+{
+    type = integer,
+    default = 80,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_Maintenance,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_StreetPattern
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_StreetPattern,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.Town_CourtyardGroups
+{
+    type = integer,
+    default = 8,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_CourtyardGroups,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_LandmarkEvery
+{
+    type = integer,
+    default = 18,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_LandmarkEvery,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Growth
+{
+    type = integer,
+    default = 55,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_Growth,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Additions
+{
+    type = integer,
+    default = 15,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_Additions,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_Architecture
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_materials,
+    translation = AzasInfiniteGenerator_Town_Architecture,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_FarmVariety
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_FarmVariety,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_MergeFarms
+{
+    type = integer,
+    default = 35,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_MergeFarms,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_NatureTrails
+{
+    type = integer,
+    default = 65,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_NatureTrails,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Town_LocalStories
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_LocalStories,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_RepairAccess
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_lots,
+    translation = AzasInfiniteGenerator_Town_RepairAccess,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_InteriorPolish
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_InteriorPolish,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_SpaceUse
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_SpaceUse,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_UtilityLines
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_life,
+    translation = AzasInfiniteGenerator_Town_UtilityLines,
+    numValues = 3,
+}
+option AzasInfiniteGenerator.Town_FamilyLayouts
+{
+    type = enum,
+    default = 2,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_FamilyLayouts,
+    numValues = 2,
+}
+option AzasInfiniteGenerator.Town_PorchShare
+{
+    type = integer,
+    default = 55,
+    page = AIGTown_buildings,
+    translation = AzasInfiniteGenerator_Town_PorchShare,
+    min = 0,
+    max = 100,
+}
+option AzasInfiniteGenerator.Hamlets
+{
+    type = boolean,
+    default = true,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_Hamlets,
+}
+option AzasInfiniteGenerator.HamletFrequency
+{
+    type = double,
+    default = 0.55,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_HamletFrequency,
+    min = 0,
+    max = 1,
+}
+option AzasInfiniteGenerator.Town_HamletHomes
+{
+    type = integer,
+    default = 4,
+    page = AIGTowns,
+    translation = AzasInfiniteGenerator_Town_HamletHomes,
+    min = 2,
+    max = 6,
+}

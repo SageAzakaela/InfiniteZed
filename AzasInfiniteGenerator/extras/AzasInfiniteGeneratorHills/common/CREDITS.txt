@@ -1,0 +1,1 @@
+Visual hills adapted from Azakaela Redfire's original Infinite Wilderness Hills code. Viewpoint and ZombieBuddy are external dependencies, not bundled.

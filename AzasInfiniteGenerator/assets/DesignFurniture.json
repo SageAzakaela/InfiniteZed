@@ -1,0 +1,7817 @@
+{
+  "source": "B42 BuildingEd BuildingFurniture.txt",
+  "sha256": "2918e80a4f64eb4cba587fcd841b19ab13bf532558432feb806c814c3cc1595e",
+  "families": [
+    "Beds",
+    "Seating",
+    "Tables",
+    "Kitchen",
+    "Bathroom",
+    "Storage",
+    "Office",
+    "Industry"
+  ],
+  "groups": [
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_14"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_21"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_25"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_26"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_29"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_28"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_36"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_39"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_38"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_41"
+        ],
+        [
+          0,
+          1,
+          "appliances_cooking_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_42"
+        ],
+        [
+          1,
+          0,
+          "appliances_cooking_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_41"
+        ],
+        [
+          0,
+          1,
+          "appliances_cooking_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_42"
+        ],
+        [
+          1,
+          0,
+          "appliances_cooking_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_49"
+        ],
+        [
+          0,
+          1,
+          "appliances_cooking_01_48"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Cooking",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_cooking_01_50"
+        ],
+        [
+          1,
+          0,
+          "appliances_cooking_01_51"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_14"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_29"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_28"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_31"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_30"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_34"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_25"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_26"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_25"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_26"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_17"
+        ],
+        [
+          0,
+          1,
+          "appliances_refrigeration_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_18"
+        ],
+        [
+          1,
+          0,
+          "appliances_refrigeration_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_36"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_42"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Appliances - Refrigeration",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "appliances_refrigeration_01_21"
+        ],
+        [
+          0,
+          1,
+          "appliances_refrigeration_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Construction",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "construction_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Construction",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "construction_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Construction",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "construction_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Construction",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "construction_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_14"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_38"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_26"
+        ],
+        [
+          1,
+          0,
+          "fixtures_bathroom_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_25"
+        ],
+        [
+          0,
+          1,
+          "fixtures_bathroom_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_31"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_01_30"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_02_5"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_02_4"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_02_24"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Bathroom",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_bathroom_02_25"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_39"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_47"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_51"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_53"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_55"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_49"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_59"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_61"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_63"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_57"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_75"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_77"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_79"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_73"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_67"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_69"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_71"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_counters_01_65"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_13"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_14"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_15"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_12"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_21"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_22"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_23"
+        ]
+      ]
+    },
+    {
+      "family": "Kitchen",
+      "sourceGroup": "Fixtures - Counters",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_hospitality_sunstarmotel_02_20"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_21"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_29"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_28"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_31"
+        ]
+      ]
+    },
+    {
+      "family": "Bathroom",
+      "sourceGroup": "Fixtures - Sinks",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "fixtures_sinks_01_30"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_14"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_12"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_15"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_5"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_4"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_7"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_2"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_1"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_10"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_9"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_14"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_12"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_15"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_5"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_4"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_7"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_82"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_80"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_83"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_81"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_73"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_72"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_75"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_74"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_2"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_1"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_70"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_71"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_69"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_68"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_10"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_9"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_78"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_79"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_77"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_76"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_30"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_28"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_31"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_29"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_25"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_24"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_27"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_26"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_18"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_16"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_19"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_21"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_20"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_23"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_28"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_29"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_27"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_26"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_16"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_23"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_43"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_40"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_42"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_47"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_46"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_44"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_50"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_48"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_51"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_49"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_53"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_52"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_55"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_54"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_42"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_40"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_43"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_45"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_44"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_47"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_46"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_50"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_48"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_51"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_49"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_53"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_52"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_55"
+        ],
+        [
+          1,
+          1,
+          "furniture_bedding_01_54"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_32"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_35"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_34"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_36"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_39"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_38"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_58"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_59"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_57"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_56"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_66"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_67"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_65"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_64"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_86"
+        ],
+        [
+          1,
+          0,
+          "furniture_bedding_01_87"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_bedding_01_85"
+        ],
+        [
+          0,
+          1,
+          "furniture_bedding_01_84"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "carpentry_02_72"
+        ],
+        [
+          1,
+          0,
+          "carpentry_02_73"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "carpentry_02_75"
+        ],
+        [
+          0,
+          1,
+          "carpentry_02_74"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "carpentry_02_76"
+        ],
+        [
+          1,
+          0,
+          "carpentry_02_77"
+        ]
+      ]
+    },
+    {
+      "family": "Beds",
+      "sourceGroup": "Furniture - Bedding",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "carpentry_02_79"
+        ],
+        [
+          0,
+          1,
+          "carpentry_02_78"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_3"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_0"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_5"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_6"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_14"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_47"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_46"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_27"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_26"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_24"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_25"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_29"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_28"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_30"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_31"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_21"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_20"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_22"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_23"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_33"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_32"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_34"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_35"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_37"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_36"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_38"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_39"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_40"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_41"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_42"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_43"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_51"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_50"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_48"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_49"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_53"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_52"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_54"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_55"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_45"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_44"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_46"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_47"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_19"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_17"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_23"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_20"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_01_21"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_25"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_26"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_29"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_01_28"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_30"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_01_31"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_34"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_19"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_18"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_16"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_17"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_21"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_20"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_22"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_23"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_29"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_28"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_30"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_31"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_11"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_10"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_8"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_9"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_13"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_12"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_14"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_15"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_5"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_4"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_6"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_7"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_35"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_34"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_33"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_32"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_39"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_38"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_36"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_37"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_24"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_25"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_26"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_27"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_36"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_38"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_39"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_40"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_41"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_42"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_43"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_42"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_48"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_49"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_50"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_51"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_44"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_49"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_50"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_48"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_51"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_53"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_54"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_52"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_55"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_56"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_57"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_58"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_59"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_44"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_45"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_46"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_47"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_1"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_0"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_3"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_2"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_57"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_56"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_59"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_58"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_61"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_60"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_63"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_01_62"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_4"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_5"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_6"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_7"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_8"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_9"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_10"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_11"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_12"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_13"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_14"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_15"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_16"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_19"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_17"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_18"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_17"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_02_16"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_02_18"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_02_19"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_53"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_52"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_54"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_55"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_0"
+        ],
+        [
+          1,
+          0,
+          "furniture_seating_indoor_03_1"
+        ]
+      ]
+    },
+    {
+      "family": "Seating",
+      "sourceGroup": "Furniture - Seating - Indoor",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_seating_indoor_03_3"
+        ],
+        [
+          0,
+          1,
+          "furniture_seating_indoor_03_2"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_42"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_44"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_46"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_47"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_22"
+        ],
+        [
+          0,
+          1,
+          "furniture_shelving_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_16"
+        ],
+        [
+          1,
+          0,
+          "furniture_shelving_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_22"
+        ],
+        [
+          0,
+          1,
+          "furniture_shelving_01_21"
+        ],
+        [
+          0,
+          2,
+          "furniture_shelving_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_16"
+        ],
+        [
+          1,
+          0,
+          "furniture_shelving_01_17"
+        ],
+        [
+          2,
+          0,
+          "furniture_shelving_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_25"
+        ],
+        [
+          0,
+          1,
+          "furniture_shelving_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_26"
+        ],
+        [
+          1,
+          0,
+          "furniture_shelving_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_30"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Shelving",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_shelving_01_31"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_16"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_17"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_18"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_19"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_24"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_25"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_26"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_27"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_1"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_2"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_5"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_6"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_17"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_18"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_21"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_22"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_14"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_25"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_26"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_31"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_30"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_28"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_29"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_34"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_37"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_36"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_38"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_39"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_57"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_56"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_58"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_59"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_61"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_01_60"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_62"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_01_63"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_46"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_47"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_44"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_49"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_48"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_50"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_51"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_42"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_53"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_01_52"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_1"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_0"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_3"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_2"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_9"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_10"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_11"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_4"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_5"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_6"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_7"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_12"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_13"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_14"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_15"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_37"
+        ],
+        [
+          0,
+          1,
+          "furniture_storage_02_36"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_38"
+        ],
+        [
+          1,
+          0,
+          "furniture_storage_02_39"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_29"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_28"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_31"
+        ]
+      ]
+    },
+    {
+      "family": "Storage",
+      "sourceGroup": "Furniture - Storage",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_storage_02_30"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_3"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_0"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_11"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_8"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_18"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_19"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_21"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_14"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_25"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_26"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_29"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_28"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_30"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_31"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_49"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_48"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_50"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_51"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_55"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_54"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_52"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_53"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_33"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_34"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_39"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_38"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_36"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_37"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_43"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_42"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_40"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_41"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_47"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_46"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_44"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_59"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_high_01_58"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - High",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_high_01_56"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_high_01_57"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_1"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_low_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_14"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_low_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_7"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_low_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_5"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_low_01_4"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_7"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_low_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_4"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_low_01_5"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_11"
+        ],
+        [
+          0,
+          1,
+          "furniture_tables_low_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_8"
+        ],
+        [
+          1,
+          0,
+          "furniture_tables_low_01_9"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_21"
+        ]
+      ]
+    },
+    {
+      "family": "Tables",
+      "sourceGroup": "Furniture - Tables - Low",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "furniture_tables_low_01_20"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Industry",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "industry_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Industry",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "industry_01_23"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_1"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_5"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_6"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_14"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_13"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_8"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_10"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_41"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_40"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_42"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_43"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_47"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_46"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_44"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_45"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_25"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_33"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_32"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_35"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_34"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_37"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_36"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_38"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_39"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_7"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_48"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_49"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_52"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_51"
+        ],
+        [
+          0,
+          2,
+          "location_business_office_generic_01_50"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_53"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_54"
+        ],
+        [
+          2,
+          0,
+          "location_business_office_generic_01_55"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_52"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_50"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_53"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_55"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_26"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_27"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_29"
+        ],
+        [
+          0,
+          1,
+          "location_business_office_generic_01_21"
+        ]
+      ]
+    },
+    {
+      "family": "Office",
+      "sourceGroup": "Location - Business - Office - Generic",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "location_business_office_generic_01_30"
+        ],
+        [
+          1,
+          0,
+          "location_business_office_generic_01_22"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_1"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_0"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "E",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_3"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "S",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_2"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_9"
+        ],
+        [
+          0,
+          1,
+          "trashcontainers_01_8"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_10"
+        ],
+        [
+          1,
+          0,
+          "trashcontainers_01_11"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_13"
+        ],
+        [
+          0,
+          1,
+          "trashcontainers_01_12"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_14"
+        ],
+        [
+          1,
+          0,
+          "trashcontainers_01_15"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_16"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_17"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_19"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_18"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_24"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_25"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_26"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "N",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_27"
+        ]
+      ]
+    },
+    {
+      "family": "Industry",
+      "sourceGroup": "Trash Containers",
+      "orient": "W",
+      "tiles": [
+        [
+          0,
+          0,
+          "trashcontainers_01_20"
+        ]
+      ]
+    }
+  ]
+}

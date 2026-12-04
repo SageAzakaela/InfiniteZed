@@ -1,0 +1,13 @@
+name=Aza's Infinite Generator
+id=AzakaelaAzasInfiniteGenerator
+author=Azakaela Redfire
+modversion=0.15.0
+poster=poster.png
+category=Map
+description=Explore seeded forests, lakes, trails and wilderness roads. Paint terrain and save world designs in the editor. Town generation is experimental and off by default. Single player. Requires ZombieBuddy.
+versionMin=42.21
+versionMax=42.22.2
+require=\ZombieBuddy
+javaJarFile=media/java/client/AzasInfiniteGenerator.jar
+javaPkgName=azasgenerator
+ZBVersionMin=2.3.0

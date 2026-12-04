@@ -1,0 +1,2832 @@
+[
+  [
+    "Seed",
+    "string",
+    "12345",
+    null,
+    null,
+    "World seed",
+    "Fixed for a save. The same seed and rules reproduce the landscape.",
+    "Terrain"
+  ],
+  [
+    "TerrainScale",
+    "integer",
+    60,
+    16,
+    2048,
+    "Terrain feature size (tiles)",
+    "Original default: 60. Larger means wider patches, lakes and clearings.",
+    "Terrain"
+  ],
+  [
+    "TerrainOctaves",
+    "integer",
+    6,
+    1,
+    8,
+    "Terrain detail layers",
+    "Original octaves. More layers add finer variations and take more generation time.",
+    "Terrain"
+  ],
+  [
+    "TerrainPersistence",
+    "double",
+    0.5,
+    0.1,
+    0.9,
+    "Terrain fine detail strength",
+    "Original persistence: how much each finer noise layer contributes.",
+    "Terrain"
+  ],
+  [
+    "TerrainLacunarity",
+    "double",
+    2.0,
+    1.1,
+    3,
+    "Terrain detail frequency",
+    "Original lacunarity: how much smaller each finer noise layer becomes.",
+    "Terrain"
+  ],
+  [
+    "Water",
+    "double",
+    0.25,
+    0,
+    0.65,
+    "Amount of water",
+    "Local terrain: frequency and size of shallow ponds at suitable sites. Original terrain: global waterline.",
+    "Terrain"
+  ],
+  [
+    "LevelWater",
+    "boolean",
+    true,
+    null,
+    null,
+    "Level water in low basins",
+    "Original terrain only: keep all water on its global plane. Local terrain always gives each pond its own level surface.",
+    "Terrain"
+  ],
+  [
+    "DarkThreshold",
+    "double",
+    0.45,
+    0,
+    1,
+    "Dark grass threshold",
+    "Inland ground below this threshold is dark grass. Level water follows the basin field. Keep thresholds in ascending order.",
+    "Terrain"
+  ],
+  [
+    "MediumThreshold",
+    "double",
+    0.7,
+    0,
+    1,
+    "Medium grass threshold",
+    "Dark grass threshold to this value is medium grass.",
+    "Terrain"
+  ],
+  [
+    "LightThreshold",
+    "double",
+    0.8,
+    0,
+    1,
+    "Light grass threshold",
+    "Medium grass threshold to this value is light grass.",
+    "Terrain"
+  ],
+  [
+    "SandThreshold",
+    "double",
+    0.88,
+    0,
+    1,
+    "Sand threshold",
+    "Above this value is inland sand. Set to 1 to remove inland sand. Dirt fills the preceding band.",
+    "Terrain"
+  ],
+  [
+    "BeachWidth",
+    "integer",
+    2,
+    0,
+    8,
+    "Beach width (tiles)",
+    "Narrow sand along water. Zero removes shore sand without changing lakes.",
+    "Terrain"
+  ],
+  [
+    "Warp",
+    "double",
+    8.0,
+    0,
+    128,
+    "Terrain warp (tiles)",
+    "Bends noise contours for less regular terrain. Zero disables it.",
+    "Terrain"
+  ],
+  [
+    "WarpScale",
+    "integer",
+    100,
+    16,
+    2048,
+    "Warp feature size",
+    "Size of the field which bends terrain and custom layer shapes.",
+    "Terrain"
+  ],
+  [
+    "Rotation",
+    "double",
+    0.0,
+    -360,
+    360,
+    "Field rotation (degrees)",
+    "Rotate terrain and vegetation around the world origin near spawn.",
+    "Terrain"
+  ],
+  [
+    "OffsetX",
+    "integer",
+    0,
+    -64000,
+    64000,
+    "Field east/west offset",
+    "Move the terrain and vegetation noise fields, without moving the spawn.",
+    "Terrain"
+  ],
+  [
+    "OffsetY",
+    "integer",
+    0,
+    -64000,
+    64000,
+    "Field north/south offset",
+    "Move the terrain and vegetation noise fields, without moving the spawn.",
+    "Terrain"
+  ],
+  [
+    "EdgeRagging",
+    "boolean",
+    true,
+    null,
+    null,
+    "Roughen terrain edges",
+    "Small deterministic edge changes like the original postprocess.",
+    "Terrain"
+  ],
+  [
+    "Erosion",
+    "boolean",
+    true,
+    null,
+    null,
+    "Dirt along mixed edges",
+    "Adds dirt grass at terrain transitions; it does not simulate moving soil.",
+    "Terrain"
+  ],
+  [
+    "Speckle",
+    "double",
+    0.006,
+    0,
+    0.1,
+    "Ground speckle density",
+    "Small dirt-grass patches break up uniform surfaces.",
+    "Terrain"
+  ],
+  [
+    "TerrainLayers",
+    "string",
+    "",
+    null,
+    null,
+    "Custom terrain layers",
+    "Use Edit terrain layers in the map preview. Later layers override earlier layers.",
+    "Terrain"
+  ],
+  [
+    "Vegetation",
+    "boolean",
+    true,
+    null,
+    null,
+    "Generate vegetation",
+    "Disable for bare ground. Water and roads always stay clear.",
+    "Vegetation"
+  ],
+  [
+    "VegetationMode",
+    "enum",
+    3,
+    1,
+    3,
+    "Vegetation method",
+    "Banded noise, ordered custom layers, or a coordinate-based mix of both.",
+    "Vegetation",
+    [
+      "Banded",
+      "Layered",
+      "Mixed"
+    ]
+  ],
+  [
+    "VegetationScale",
+    "integer",
+    50,
+    16,
+    2048,
+    "Vegetation patch size (tiles)",
+    "Independent from terrain size. Original default: 50.",
+    "Vegetation"
+  ],
+  [
+    "VegetationOctaves",
+    "integer",
+    5,
+    1,
+    8,
+    "Vegetation detail layers",
+    "More octaves add finer vegetation patches.",
+    "Vegetation"
+  ],
+  [
+    "VegetationPersistence",
+    "double",
+    0.55,
+    0.1,
+    0.9,
+    "Vegetation fine detail strength",
+    "Relative strength of finer vegetation layers.",
+    "Vegetation"
+  ],
+  [
+    "VegetationLacunarity",
+    "double",
+    2.0,
+    1.1,
+    3,
+    "Vegetation detail frequency",
+    "Frequency between vegetation noise layers.",
+    "Vegetation"
+  ],
+  [
+    "MixedWetness",
+    "double",
+    0.5,
+    0,
+    1,
+    "Share of layered vegetation",
+    "In Mixed mode: 0 is all banded, 1 is all layered.",
+    "Vegetation"
+  ],
+  [
+    "CoverBias",
+    "double",
+    0.0,
+    -0.5,
+    0.5,
+    "Vegetation coverage bias",
+    "Negative creates more open ground. Positive favours woodland and dense vegetation.",
+    "Vegetation"
+  ],
+  [
+    "Trees",
+    "double",
+    1.0,
+    0,
+    2,
+    "Tree density",
+    "Scattered trees through forest bands. Spacing still applies. Zero means no trees.",
+    "Vegetation"
+  ],
+  [
+    "TreeSpacing",
+    "integer",
+    3,
+    1,
+    6,
+    "Legacy tree spacing (tiles)",
+    "Used only by Original spacing. Forest neighborhoods allow adjacent trees and use the neighbor limit instead.",
+    "Vegetation"
+  ],
+  [
+    "TreeLayout",
+    "enum",
+    2,
+    1,
+    2,
+    "Forest layout",
+    "Forest neighborhoods allow adjacent trunks while keeping open sides. Original spacing preserves old recipes.",
+    "Vegetation",
+    [
+      "Original spacing",
+      "Forest neighborhoods"
+    ]
+  ],
+  [
+    "TreeNeighbors",
+    "integer",
+    2,
+    0,
+    3,
+    "Maximum tree neighbors",
+    "Maximum immediately neighboring trunks on the four sides of a generated tree. 2 leaves at least two sides open; 3 allows denser groves. Native rolls may leave more space.",
+    "Vegetation"
+  ],
+  [
+    "ForestPatchiness",
+    "double",
+    0.7,
+    0,
+    1,
+    "Forest variation",
+    "Varies trunk coverage across broad woodland regions and smaller groves. Higher values make stronger clearings and thickets.",
+    "Vegetation"
+  ],
+  [
+    "ForestAge",
+    "integer",
+    60,
+    0,
+    100,
+    "Forest starting age",
+    "Young to ancient: biases adult trees toward smaller or larger native stages within your size limits. This is an age profile, not a number of years.",
+    "Vegetation"
+  ],
+  [
+    "ForestAgeMix",
+    "integer",
+    55,
+    0,
+    100,
+    "Forest age mix",
+    "Zero gives adults one size class near your chosen age. Higher values mix more sizes within your limits. Saplings have their own share.",
+    "Vegetation"
+  ],
+  [
+    "TreeMinSize",
+    "enum",
+    2,
+    1,
+    5,
+    "Minimum starting adult size",
+    "Smallest starting adult tree. Saplings are exempt. These are native tree stages; their appearance varies by species.",
+    "Vegetation",
+    [
+      "Small",
+      "Medium",
+      "Large (jumbo)",
+      "Huge (XL)",
+      "Giant (XXL)"
+    ]
+  ],
+  [
+    "TreeMaxSize",
+    "enum",
+    4,
+    1,
+    5,
+    "Maximum starting adult size",
+    "Largest starting adult tree. Native trees can grow later. The preview keeps minimum and maximum in order.",
+    "Vegetation",
+    [
+      "Small",
+      "Medium",
+      "Large (jumbo)",
+      "Huge (XL)",
+      "Giant (XXL)"
+    ]
+  ],
+  [
+    "SaplingShare",
+    "double",
+    0.12,
+    0,
+    1,
+    "Sapling share",
+    "Share of starting trees that are baby saplings: 0 = none, 0.12 = 12%, 1 = saplings only. Replaces adult trees rather than adding density.",
+    "Vegetation"
+  ],
+  [
+    "JumboTrees",
+    "double",
+    0.08,
+    0,
+    0.8,
+    "Legacy jumbo share (older worlds)",
+    "Compatibility setting for older worlds. Forest age, age mix and adult size limits control new worlds instead.",
+    "Vegetation"
+  ],
+  [
+    "BiomeScale",
+    "integer",
+    180,
+    96,
+    4096,
+    "Forest species region size",
+    "Pine, birch and mixed hardwood regions. Independent of ground patch size.",
+    "Vegetation"
+  ],
+  [
+    "Temperature",
+    "double",
+    0.0,
+    -1,
+    1,
+    "Warmth bias",
+    "Negative favours pine; positive favours mixed hardwoods.",
+    "Vegetation"
+  ],
+  [
+    "Moisture",
+    "double",
+    0.0,
+    -1,
+    1,
+    "Moisture bias",
+    "Adjusts vegetation cover, independently of water coverage.",
+    "Vegetation"
+  ],
+  [
+    "Plants",
+    "double",
+    1.0,
+    0,
+    2,
+    "Ground grass and plants",
+    "Native grass and plant density.",
+    "Vegetation"
+  ],
+  [
+    "Bushes",
+    "double",
+    1.0,
+    0,
+    2,
+    "Bush density",
+    "Bush patches and scattered undergrowth.",
+    "Vegetation"
+  ],
+  [
+    "Flowers",
+    "double",
+    1.0,
+    0,
+    3,
+    "Small plant details",
+    "Native small decorative plants on fertile ground.",
+    "Vegetation"
+  ],
+  [
+    "Leaves",
+    "double",
+    1.0,
+    0,
+    3,
+    "Forest leaf litter",
+    "Native leaf details in wooded vegetation bands.",
+    "Vegetation"
+  ],
+  [
+    "Rocks",
+    "double",
+    1.0,
+    0,
+    3,
+    "Boulders and deposits",
+    "Native resource deposits and boulders.",
+    "Vegetation"
+  ],
+  [
+    "VegetationLayers",
+    "string",
+    "1|0.45|70|4|0.55|2|0|1013|0;2|0.58|60|4|0.55|2|0|2026|6;3|0.62|55|5|0.55|2|0|3039|3;4|0.72|55|5|0.55|2|0|4052|1;5|0.8|50|5|0.55|2|0|5065|1;6|0.86|48|4|0.55|2|0|6078|6",
+    null,
+    null,
+    "Custom vegetation layers",
+    "Use Edit vegetation layers in the map preview. Each layer has its own noise and ground filter.",
+    "Vegetation"
+  ],
+  [
+    "Roads",
+    "boolean",
+    true,
+    null,
+    null,
+    "Wilderness road network",
+    "Connect wilderness regions with roads. Settlement streets are controlled by Abandoned settlements.",
+    "Roads"
+  ],
+  [
+    "RoadStyle",
+    "enum",
+    1,
+    1,
+    2,
+    "Road layout",
+    "Branching uses shared junctions and side tracks. Winding grid preserves the prototype pattern.",
+    "Roads",
+    [
+      "Branching network",
+      "Winding grid"
+    ]
+  ],
+  [
+    "RoadAngles",
+    "enum",
+    2,
+    1,
+    3,
+    "Road angles",
+    "Allowed angles for branching roads.",
+    "Roads",
+    [
+      "Right angles",
+      "Right angles and diagonals",
+      "Free angles"
+    ]
+  ],
+  [
+    "RoadSpacing",
+    "integer",
+    512,
+    256,
+    4096,
+    "Main junction spacing (tiles)",
+    "Larger values make the main network sparser.",
+    "Roads"
+  ],
+  [
+    "RoadWidth",
+    "integer",
+    5,
+    2,
+    12,
+    "Main road width (tiles)",
+    "Width of the main dirt roads.",
+    "Roads"
+  ],
+  [
+    "SideRoadWidth",
+    "integer",
+    2,
+    1,
+    8,
+    "Side track width (tiles)",
+    "Width of branches from the main network.",
+    "Roads"
+  ],
+  [
+    "SideBranches",
+    "integer",
+    3,
+    0,
+    8,
+    "Side branches per junction",
+    "Dead-end tracks create a less regular network.",
+    "Roads"
+  ],
+  [
+    "BranchLength",
+    "integer",
+    90,
+    20,
+    256,
+    "Side track length (tiles)",
+    "Typical branch length, varied by the seed.",
+    "Roads"
+  ],
+  [
+    "RoadBend",
+    "double",
+    0.4,
+    0,
+    1,
+    "Main route irregularity",
+    "How far the route bends between shared junctions.",
+    "Roads"
+  ],
+  [
+    "HillModel",
+    "enum",
+    2,
+    1,
+    2,
+    "Landform style",
+    "Ridges and valleys uses broad uplands, winding ridges and soft valley floors. Original preserves earlier worlds. Changing this reshapes an editor design; existing played worlds keep their saved recipe.",
+    "Hills",
+    [
+      "Original hills",
+      "Ridges and valleys"
+    ]
+  ],
+  [
+    "LocalTerrain",
+    "boolean",
+    true,
+    null,
+    null,
+    "Local roads and shallow lakes",
+    "Roads follow nearby ground along their route and flatten across their width. Lakes use shallow local basins. New worlds only; played worlds keep their saved recipe.",
+    "Hills"
+  ],
+  [
+    "Hills",
+    "double",
+    12.0,
+    0,
+    96,
+    "Relief height",
+    "Shapes lakes, roads and visible terrain. Enable the Aza's Infinite Generator - Viewpoint Hills companion and Viewpoint 3D to see hills. Movement and collision remain on the flat game grid. Zero disables visual displacement.",
+    "Hills"
+  ],
+  [
+    "HillScale",
+    "integer",
+    320,
+    64,
+    2048,
+    "Hill size (tiles)",
+    "Larger values make gentler, broader hills. New recipes start at 320 tiles.",
+    "Hills"
+  ],
+  [
+    "HillContrast",
+    "double",
+    1.4,
+    0.5,
+    3,
+    "Hill relief",
+    "Higher makes the difference between hills and valleys more pronounced.",
+    "Hills"
+  ],
+  [
+    "HillRoughness",
+    "double",
+    0.1,
+    0,
+    1,
+    "Small hill detail",
+    "Blends broad undulations with smaller rises on the hills.",
+    "Hills"
+  ],
+  [
+    "HillRidges",
+    "double",
+    0.4,
+    0,
+    1,
+    "Ridge strength",
+    "For Ridges and valleys: raises long ridgelines in upland regions. Zero leaves broad rolling country.",
+    "Hills"
+  ],
+  [
+    "HillValleys",
+    "double",
+    0.4,
+    0,
+    1,
+    "Valley depth",
+    "For Ridges and valleys: carves wide, softer low corridors. This shapes the land; it does not simulate flowing rivers.",
+    "Hills"
+  ],
+  [
+    "HillMeander",
+    "double",
+    0.7,
+    0,
+    1,
+    "Landform meander",
+    "For Ridges and valleys: bends ridges and valleys over regional distances. Hill scale controls their overall size.",
+    "Hills"
+  ],
+  [
+    "HillStatus",
+    "boolean",
+    false,
+    null,
+    null,
+    "Show hill status on arrival",
+    "Briefly reports if the companion or its dependencies are missing from this save.",
+    "Hills"
+  ],
+  [
+    "WildZombies",
+    "double",
+    0.0002,
+    0,
+    0.01,
+    "Wilderness zombie chance",
+    "Native world generation chance. Regular zombie sandbox rules also apply.",
+    "Survival"
+  ],
+  [
+    "StarterKit",
+    "boolean",
+    true,
+    null,
+    null,
+    "Wilderness starter kit",
+    "Knife, water, matches and saw for a new character.",
+    "Survival"
+  ],
+  [
+    "Revision",
+    "integer",
+    2,
+    1,
+    2,
+    "Generation revision",
+    "New saves use 2. Existing revision-1 saves keep their old terrain rules. Do not change mid-save.",
+    "Terrain"
+  ],
+  [
+    "VegetationRotation",
+    "integer",
+    0,
+    -360,
+    360,
+    "Vegetation rotation",
+    "Independent transform for the vegetation field.",
+    "Vegetation"
+  ],
+  [
+    "VegetationOffsetX",
+    "integer",
+    0,
+    -64000,
+    64000,
+    "Vegetation east/west offset",
+    "Independent transform for the vegetation field.",
+    "Vegetation"
+  ],
+  [
+    "VegetationOffsetY",
+    "integer",
+    0,
+    -64000,
+    64000,
+    "Vegetation north/south offset",
+    "Independent transform for the vegetation field.",
+    "Vegetation"
+  ],
+  [
+    "VegetationWarp",
+    "double",
+    0,
+    0,
+    128,
+    "Vegetation warp",
+    "Bends only vegetation patches.",
+    "Vegetation"
+  ],
+  [
+    "RespectTerrain",
+    "boolean",
+    true,
+    null,
+    null,
+    "Vegetation follows terrain",
+    "Adds the original coverage biases for grass, dirt and sand. Water remains bare.",
+    "Vegetation"
+  ],
+  [
+    "RoadFollowHills",
+    "boolean",
+    true,
+    null,
+    null,
+    "Paths follow hills",
+    "Without construction, route around steep terrain. With construction, roads prepare a gently graded bed using the maximum incline setting. Physical game floors stay flat.",
+    "Roads"
+  ],
+  [
+    "RoadMaxSlope",
+    "integer",
+    25,
+    5,
+    100,
+    "Maximum path incline (%)",
+    "Maximum roadbed incline in the relief field with road construction enabled. Otherwise limits the surveyed natural slope and may skip unreachable links.",
+    "Roads"
+  ],
+  [
+    "RoadSlopePenalty",
+    "double",
+    6,
+    0,
+    12,
+    "Slope avoidance",
+    "Higher values favour flatter routes even below the maximum incline. Zero uses only the hard incline limit. Applies when Paths follow hills is enabled.",
+    "Roads"
+  ],
+  [
+    "RoadPlanner",
+    "enum",
+    1,
+    1,
+    2,
+    "Road planner",
+    "Terrain-aware paths checks water, vegetation and enabled hill rules for every link. Fast branching only searches for hill detours when needed. Searches can abandon blocked links.",
+    "Roads",
+    [
+      "Fast branching",
+      "Terrain-aware paths"
+    ]
+  ],
+  [
+    "RoadHierarchy",
+    "boolean",
+    true,
+    null,
+    null,
+    "Branch roads from larger roads",
+    "Highways lead to major roads, main roads, then side tracks. Disable to use independent counts.",
+    "Roads"
+  ],
+  [
+    "RoadAvoidTrees",
+    "boolean",
+    true,
+    null,
+    null,
+    "Roads avoid dense woodland",
+    "Terrain-aware planner favours open ground.",
+    "Roads"
+  ],
+  [
+    "RoadSeed",
+    "integer",
+    0,
+    -1000000,
+    1000000,
+    "Road seed offset",
+    "Changes the road layout without moving terrain.",
+    "Roads"
+  ],
+  [
+    "RoadPathGrid",
+    "integer",
+    12,
+    4,
+    32,
+    "Route search step (tiles)",
+    "Smaller is more detailed but slower. Each search is capped at 768 explored nodes.",
+    "Roads"
+  ],
+  [
+    "RoadMaxCost",
+    "double",
+    3,
+    0.5,
+    10,
+    "Maximum route terrain cost",
+    "Rejects route segments crossing terrain that is too difficult.",
+    "Roads"
+  ],
+  [
+    "HighwayCount",
+    "integer",
+    2,
+    0,
+    6,
+    "Highway branch count",
+    "Per parent road when hierarchy is on; otherwise per region. At most 64 branches per region.",
+    "Roads"
+  ],
+  [
+    "HighwayWidth",
+    "integer",
+    8,
+    1,
+    14,
+    "Highway width",
+    "Width in tiles.",
+    "Roads"
+  ],
+  [
+    "HighwayMinLength",
+    "integer",
+    140,
+    12,
+    512,
+    "Highway minimum length",
+    "Branch length in tiles.",
+    "Roads"
+  ],
+  [
+    "HighwayMaxLength",
+    "integer",
+    260,
+    12,
+    768,
+    "Highway maximum length",
+    "Branch length in tiles, bounded by the region size.",
+    "Roads"
+  ],
+  [
+    "HighwaySnap",
+    "integer",
+    9,
+    1,
+    24,
+    "Highway grid snap",
+    "Snaps branch endpoints to a shared grid.",
+    "Roads"
+  ],
+  [
+    "HighwayAngles",
+    "enum",
+    1,
+    1,
+    4,
+    "Highway angle rule",
+    "Inherit the global angle rule, or override it for this tier.",
+    "Roads",
+    [
+      "Use global",
+      "Right angles",
+      "Right angles and diagonals",
+      "Free angles"
+    ]
+  ],
+  [
+    "MajorCount",
+    "integer",
+    2,
+    0,
+    6,
+    "Major branch count",
+    "Per parent road when hierarchy is on; otherwise per region. At most 64 branches per region.",
+    "Roads"
+  ],
+  [
+    "MajorWidth",
+    "integer",
+    5,
+    1,
+    14,
+    "Major width",
+    "Width in tiles.",
+    "Roads"
+  ],
+  [
+    "MajorMinLength",
+    "integer",
+    100,
+    12,
+    512,
+    "Major minimum length",
+    "Branch length in tiles.",
+    "Roads"
+  ],
+  [
+    "MajorMaxLength",
+    "integer",
+    190,
+    12,
+    768,
+    "Major maximum length",
+    "Branch length in tiles, bounded by the region size.",
+    "Roads"
+  ],
+  [
+    "MajorSnap",
+    "integer",
+    6,
+    1,
+    24,
+    "Major grid snap",
+    "Snaps branch endpoints to a shared grid.",
+    "Roads"
+  ],
+  [
+    "MajorAngles",
+    "enum",
+    1,
+    1,
+    4,
+    "Major angle rule",
+    "Inherit the global angle rule, or override it for this tier.",
+    "Roads",
+    [
+      "Use global",
+      "Right angles",
+      "Right angles and diagonals",
+      "Free angles"
+    ]
+  ],
+  [
+    "MainCount",
+    "integer",
+    2,
+    0,
+    6,
+    "Main branch count",
+    "Per parent road when hierarchy is on; otherwise per region. At most 64 branches per region.",
+    "Roads"
+  ],
+  [
+    "MainWidth",
+    "integer",
+    4,
+    1,
+    14,
+    "Main width",
+    "Width in tiles.",
+    "Roads"
+  ],
+  [
+    "MainMinLength",
+    "integer",
+    75,
+    12,
+    512,
+    "Main minimum length",
+    "Branch length in tiles.",
+    "Roads"
+  ],
+  [
+    "MainMaxLength",
+    "integer",
+    150,
+    12,
+    768,
+    "Main maximum length",
+    "Branch length in tiles, bounded by the region size.",
+    "Roads"
+  ],
+  [
+    "MainSnap",
+    "integer",
+    6,
+    1,
+    24,
+    "Main grid snap",
+    "Snaps branch endpoints to a shared grid.",
+    "Roads"
+  ],
+  [
+    "MainAngles",
+    "enum",
+    1,
+    1,
+    4,
+    "Main angle rule",
+    "Inherit the global angle rule, or override it for this tier.",
+    "Roads",
+    [
+      "Use global",
+      "Right angles",
+      "Right angles and diagonals",
+      "Free angles"
+    ]
+  ],
+  [
+    "SideCount",
+    "integer",
+    2,
+    0,
+    6,
+    "Side branch count",
+    "Per parent road when hierarchy is on; otherwise per region. At most 64 branches per region.",
+    "Roads"
+  ],
+  [
+    "SideWidth",
+    "integer",
+    2,
+    1,
+    14,
+    "Side width",
+    "Width in tiles.",
+    "Roads"
+  ],
+  [
+    "SideMinLength",
+    "integer",
+    45,
+    12,
+    512,
+    "Side minimum length",
+    "Branch length in tiles.",
+    "Roads"
+  ],
+  [
+    "SideMaxLength",
+    "integer",
+    95,
+    12,
+    768,
+    "Side maximum length",
+    "Branch length in tiles, bounded by the region size.",
+    "Roads"
+  ],
+  [
+    "SideSnap",
+    "integer",
+    3,
+    1,
+    24,
+    "Side grid snap",
+    "Snaps branch endpoints to a shared grid.",
+    "Roads"
+  ],
+  [
+    "SideAngles",
+    "enum",
+    1,
+    1,
+    4,
+    "Side angle rule",
+    "Inherit the global angle rule, or override it for this tier.",
+    "Roads",
+    [
+      "Use global",
+      "Right angles",
+      "Right angles and diagonals",
+      "Free angles"
+    ]
+  ],
+  [
+    "Floor1",
+    "string",
+    "",
+    null,
+    null,
+    "Dark grass tile override",
+    "Choose from the Palette grid in the preview. Empty uses the native family and its variations.",
+    "Palette"
+  ],
+  [
+    "Floor2",
+    "string",
+    "",
+    null,
+    null,
+    "Medium grass tile override",
+    "Choose from the Palette grid in the preview. Empty uses the native family and its variations.",
+    "Palette"
+  ],
+  [
+    "Floor3",
+    "string",
+    "",
+    null,
+    null,
+    "Light grass tile override",
+    "Choose from the Palette grid in the preview. Empty uses the native family and its variations.",
+    "Palette"
+  ],
+  [
+    "Floor4",
+    "string",
+    "",
+    null,
+    null,
+    "Dirt tile override",
+    "Choose from the Palette grid in the preview. Empty uses the native family and its variations.",
+    "Palette"
+  ],
+  [
+    "Floor5",
+    "string",
+    "",
+    null,
+    null,
+    "Sand tile override",
+    "Choose from the Palette grid in the preview. Empty uses the native family and its variations.",
+    "Palette"
+  ],
+  [
+    "Floor6",
+    "string",
+    "",
+    null,
+    null,
+    "Dirt grass tile override",
+    "Choose from the Palette grid in the preview. Empty uses the native family and its variations.",
+    "Palette"
+  ],
+  [
+    "RoadSurface",
+    "enum",
+    1,
+    1,
+    4,
+    "Road surface",
+    "Verified base-game tile families.",
+    "Palette",
+    [
+      "Dirt",
+      "Light gravel",
+      "Asphalt",
+      "Dark asphalt"
+    ]
+  ],
+  [
+    "Details",
+    "boolean",
+    true,
+    null,
+    null,
+    "Decorate the landscape",
+    "Adds details once as new terrain is generated.",
+    "Details"
+  ],
+  [
+    "DetailDensity",
+    "double",
+    1,
+    0,
+    3,
+    "All detail density",
+    "Scales the individual detail chances. At most two extra details per square.",
+    "Details"
+  ],
+  [
+    "DetailScale",
+    "integer",
+    55,
+    8,
+    256,
+    "Detail patch size",
+    "Larger values group clutter into broader patches.",
+    "Details"
+  ],
+  [
+    "DetailCluster",
+    "integer",
+    2,
+    1,
+    6,
+    "Detail cluster width",
+    "Creates small clusters of the same detail family.",
+    "Details"
+  ],
+  [
+    "DetailFlowers",
+    "double",
+    0.025,
+    0,
+    0.3,
+    "Flowers chance",
+    "Decorative flowers on grass.",
+    "Details"
+  ],
+  [
+    "DetailLeaves",
+    "double",
+    0.05,
+    0,
+    0.3,
+    "Leaves chance",
+    "Decorative leaves on woodland.",
+    "Details"
+  ],
+  [
+    "DetailTwigs",
+    "double",
+    0.025,
+    0,
+    0.3,
+    "Twigs chance",
+    "Decorative twigs on woodland.",
+    "Details"
+  ],
+  [
+    "DetailPapers",
+    "double",
+    0.02,
+    0,
+    0.3,
+    "Papers chance",
+    "Decorative papers on roads and ruins.",
+    "Details"
+  ],
+  [
+    "DetailTrash",
+    "double",
+    0.015,
+    0,
+    0.3,
+    "Trash chance",
+    "Decorative trash on roads and ruins.",
+    "Details"
+  ],
+  [
+    "DetailCracks",
+    "double",
+    0.02,
+    0,
+    0.3,
+    "Cracks chance",
+    "Decorative cracks on roads and ruins.",
+    "Details"
+  ],
+  [
+    "DetailBlood",
+    "double",
+    0,
+    0,
+    0.3,
+    "Blood chance",
+    "Decorative blood on roads and ruins.",
+    "Details"
+  ],
+  [
+    "DetailSprouts",
+    "double",
+    0.015,
+    0,
+    0.3,
+    "Sprouts chance",
+    "Decorative sprouts on grass.",
+    "Details"
+  ],
+  [
+    "DesignVariation",
+    "integer",
+    0,
+    0,
+    100,
+    "Drawing variation",
+    "Extra procedural variation over painted terrain, vegetation, roads, details and heights. Buildings and barriers stay exact.",
+    "Design"
+  ],
+  [
+    "Design1",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 1",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design2",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 2",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design3",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 3",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design4",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 4",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design5",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 5",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design6",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 6",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design7",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 7",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Design8",
+    "string",
+    "",
+    null,
+    null,
+    "Drawing data 8",
+    "Managed by Paint mode in the world preview. Save and share using a whole-world preset.",
+    "Design"
+  ],
+  [
+    "Towns",
+    "boolean",
+    false,
+    null,
+    null,
+    "Generate towns (experimental)",
+    "Off by default. Enable procedural settlements, buildings and town connections. Wilderness roads and painted features work independently.",
+    "Towns"
+  ],
+  [
+    "TownFrequency",
+    "double",
+    0.7,
+    0,
+    1,
+    "Town frequency",
+    "Chance that a regional road junction has a town. Your starting town always exists while towns are enabled.",
+    "Towns"
+  ],
+  [
+    "TownSpacing",
+    "integer",
+    6,
+    4,
+    16,
+    "Town spacing (256-tile cells)",
+    "Distance between town origins and country road junctions. Six cells is 1536 tiles.",
+    "Towns"
+  ],
+  [
+    "TownSizeMin",
+    "integer",
+    1,
+    1,
+    3,
+    "Minimum town width/depth (cells)",
+    "Each cell is 256 tiles across and contains varied blocks.",
+    "Towns"
+  ],
+  [
+    "TownSizeMax",
+    "integer",
+    2,
+    1,
+    3,
+    "Maximum town width/depth (cells)",
+    "Town widths and depths vary independently within these bounds.",
+    "Towns"
+  ],
+  [
+    "TownConnections",
+    "boolean",
+    true,
+    null,
+    null,
+    "Connect town streets",
+    "Continuous roads meet town streets exactly. These reserve dry corridors through the terrain; they do not construct bridges. Painted buildings must stay off these roads.",
+    "Towns"
+  ],
+  [
+    "Town_BlockMin",
+    "integer",
+    80,
+    56,
+    256,
+    "Minimum block width",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_BlockMax",
+    "integer",
+    128,
+    56,
+    256,
+    "Maximum block width",
+    "Blocks are multiples of eight and must divide a 256-tile cell. The in-game planner checks feasible combinations. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_LotsMin",
+    "integer",
+    6,
+    1,
+    12,
+    "Minimum lots per town block",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_LotsMax",
+    "integer",
+    10,
+    1,
+    12,
+    "Maximum lots per town block",
+    "Large buildings need fewer lots or larger blocks. Nature blocks have no housing lots. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_LotMix",
+    "enum",
+    1,
+    1,
+    4,
+    "Neighborhood emphasis",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots",
+    [
+      "Mixed commons",
+      "Mostly homes",
+      "Mostly shops",
+      "Cottage communities"
+    ]
+  ],
+  [
+    "Town_Parks",
+    "integer",
+    5,
+    0,
+    100,
+    "Small park lots",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_FarmEvery",
+    "integer",
+    9,
+    0,
+    100,
+    "Roughly one farm in every N lots (0 disables)",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_AnimalFarms",
+    "integer",
+    25,
+    0,
+    100,
+    "Farms with animals",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_Cottages",
+    "integer",
+    0,
+    0,
+    100,
+    "Private cottage courts",
+    "Five single-bedroom cottages around shared amenities, where the lot fits. Cottages remain one storey. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_PairedHomes",
+    "integer",
+    5,
+    0,
+    100,
+    "Pairs sharing a gazebo",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_Wilderness",
+    "integer",
+    20,
+    0,
+    100,
+    "Nature district frequency",
+    "Relative frequency of connected forests and fields; the calm starting neighborhood stays developed. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_NatureMin",
+    "integer",
+    1,
+    1,
+    5,
+    "Minimum nature district blocks",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_NatureMax",
+    "integer",
+    5,
+    1,
+    5,
+    "Maximum nature district blocks",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_Meadows",
+    "integer",
+    33,
+    0,
+    100,
+    "Nature districts that are meadows",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_Lakes",
+    "integer",
+    33,
+    0,
+    100,
+    "Forests with a lake",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town lots"
+  ],
+  [
+    "Town_SettlementStyle",
+    "enum",
+    2,
+    1,
+    2,
+    "Neighborhood buildings",
+    "Separate homes have one kitchen; businesses have a single trade, storage and toilets. Occasional shop flats put a home upstairs. Existing saves keep their original recipe.",
+    "Town buildings",
+    [
+      "Communal mixed-use buildings",
+      "Homes and separate businesses"
+    ]
+  ],
+  [
+    "Town_BusinessLots",
+    "integer",
+    25,
+    0,
+    100,
+    "Separate businesses (%)",
+    "Share of ordinary buildings assigned a single business. Community landmarks and farm lots are separate. Combined with shop flats, must not exceed 100%.",
+    "Town buildings"
+  ],
+  [
+    "Town_MixedLots",
+    "integer",
+    10,
+    0,
+    100,
+    "Shops with homes upstairs (%)",
+    "Occasional shop flats, only where at least two floors and a complete upstairs home fit. Remaining ordinary buildings are homes.",
+    "Town buildings"
+  ],
+  [
+    "Town_WidthMin",
+    "integer",
+    10,
+    10,
+    64,
+    "Minimum interior width",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_WidthMax",
+    "integer",
+    14,
+    10,
+    64,
+    "Maximum interior width",
+    "The town designer also reserves four tiles for exterior edges and balconies, plus driveway space. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_DepthMin",
+    "integer",
+    12,
+    12,
+    64,
+    "Minimum interior depth",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_DepthMax",
+    "integer",
+    18,
+    12,
+    64,
+    "Maximum interior depth",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_FloorsMin",
+    "integer",
+    1,
+    1,
+    29,
+    "Minimum occupied storeys",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_FloorsMax",
+    "integer",
+    2,
+    1,
+    29,
+    "Maximum occupied storeys",
+    "Maximum 29 occupied floors with standard ceilings, 14 with double-height ceilings, or 9 with triple-height ceilings. Room for rooftop access is reserved. If these choices conflict, the startup panel offers compatible alternatives before building anything. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_StoreyHeight",
+    "enum",
+    1,
+    1,
+    3,
+    "Ceiling height",
+    "Uses real empty vertical space and continuous stairs. Standard ceilings allow up to 29 occupied floors; double height allows 14; triple height allows 9. If these choices conflict, the startup panel lets you keep either the floor count or the ceiling height. Town choices apply to new saves.",
+    "Town buildings",
+    [
+      "Standard",
+      "Double height",
+      "Triple height"
+    ]
+  ],
+  [
+    "Town_RoomsMin",
+    "integer",
+    2,
+    0,
+    48,
+    "Minimum small rooms per storey",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Bedrooms, bathrooms and small shops; shared lobbies and circulation are additional. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_RoomsMax",
+    "integer",
+    8,
+    0,
+    48,
+    "Maximum small rooms per storey",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_RoomMin",
+    "integer",
+    3,
+    3,
+    12,
+    "Minimum small-room side",
+    "Minimum private room side. Separate buildings use this to fit bedrooms and back rooms; bathrooms and storage may be smaller.",
+    "Town buildings"
+  ],
+  [
+    "Town_RoomMax",
+    "integer",
+    6,
+    3,
+    16,
+    "Maximum small-room side",
+    "Maximum private room side. Living rooms, shops and circulation can be larger.",
+    "Town buildings"
+  ],
+  [
+    "Town_CommercialMin",
+    "integer",
+    0,
+    0,
+    29,
+    "Minimum commercial storeys",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_CommercialMax",
+    "integer",
+    1,
+    0,
+    29,
+    "Maximum commercial storeys",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Cannot exceed the minimum occupied storeys, so even the shortest building can hold its commercial floors. The startup panel can offer a compatible adjustment before building anything. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_CommercialPlacement",
+    "enum",
+    1,
+    1,
+    3,
+    "Commercial floor placement",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings",
+    [
+      "Lower floors",
+      "Scattered floors",
+      "Alternating floors"
+    ]
+  ],
+  [
+    "Town_ShopMix",
+    "enum",
+    1,
+    1,
+    4,
+    "Kinds of shared businesses",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings",
+    [
+      "All services",
+      "Grocery and convenience",
+      "Laundry and workshops",
+      "Music and reading"
+    ]
+  ],
+  [
+    "Town_Bedrooms",
+    "integer",
+    55,
+    0,
+    100,
+    "Small rooms used as bedrooms",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_Bathrooms",
+    "integer",
+    20,
+    0,
+    100,
+    "Small rooms used as bathrooms",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_Balconies",
+    "integer",
+    0,
+    0,
+    100,
+    "Buildings with balconies",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_FireEscapes",
+    "integer",
+    33,
+    0,
+    100,
+    "Taller buildings with fire escapes",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_Penthouses",
+    "integer",
+    0,
+    0,
+    100,
+    "Rooftop bedroom suites",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_RoofLounges",
+    "integer",
+    0,
+    0,
+    100,
+    "Rooftop seating and grills",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_RoofGardens",
+    "integer",
+    0,
+    0,
+    100,
+    "Buildings with rooftop planters",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_RoofAwnings",
+    "integer",
+    0,
+    0,
+    100,
+    "Covered rooftop bars",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town buildings"
+  ],
+  [
+    "Town_Exterior",
+    "enum",
+    1,
+    1,
+    6,
+    "Exterior walls",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "Survey-inspired mix",
+      "Wood siding",
+      "Brick",
+      "Stone",
+      "Plaster",
+      "Industrial"
+    ]
+  ],
+  [
+    "Town_Interior",
+    "enum",
+    1,
+    1,
+    5,
+    "Interior walls",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "Survey-inspired mix",
+      "Paint and wallpaper",
+      "Wood panels",
+      "Brick",
+      "Industrial"
+    ]
+  ],
+  [
+    "Town_Floors",
+    "enum",
+    1,
+    1,
+    5,
+    "Interior flooring",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "By room and household",
+      "Wood",
+      "Tile",
+      "Carpet",
+      "Concrete"
+    ]
+  ],
+  [
+    "Town_Roofs",
+    "enum",
+    1,
+    1,
+    4,
+    "Roof terrace finish",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "Household mix",
+      "Stone",
+      "Concrete",
+      "Wood"
+    ]
+  ],
+  [
+    "Town_Roads",
+    "enum",
+    1,
+    1,
+    4,
+    "Street surface",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "Dark asphalt",
+      "Light asphalt",
+      "Concrete",
+      "Gravel"
+    ]
+  ],
+  [
+    "Town_Sidewalks",
+    "enum",
+    1,
+    1,
+    3,
+    "Sidewalk finish",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "Pavers",
+      "Stone",
+      "Concrete"
+    ]
+  ],
+  [
+    "Town_RoadWidth",
+    "integer",
+    6,
+    4,
+    12,
+    "Street width",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials"
+  ],
+  [
+    "Town_SidewalkWidth",
+    "integer",
+    2,
+    1,
+    4,
+    "Sidewalk width",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials"
+  ],
+  [
+    "Town_FenceStyle",
+    "enum",
+    1,
+    1,
+    5,
+    "Property boundaries",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials",
+    [
+      "Varied",
+      "Low picket",
+      "Tall wood",
+      "Metal",
+      "Hedges"
+    ]
+  ],
+  [
+    "Town_Fences",
+    "integer",
+    85,
+    0,
+    100,
+    "Property boundary density",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town materials"
+  ],
+  [
+    "Town_Furniture",
+    "integer",
+    100,
+    0,
+    200,
+    "Furniture density",
+    "Zero leaves interiors unfurnished. Above 100 adds usable seating and storage while protecting circulation. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Decoration",
+    "integer",
+    100,
+    0,
+    200,
+    "Art and decorative objects",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Trees",
+    "integer",
+    100,
+    0,
+    250,
+    "Tree density",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Planting",
+    "integer",
+    100,
+    0,
+    250,
+    "Flowers, bushes and gardens",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Garages",
+    "integer",
+    35,
+    0,
+    100,
+    "Detached garages",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Sheds",
+    "integer",
+    40,
+    0,
+    100,
+    "Garden sheds",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Cars",
+    "integer",
+    85,
+    0,
+    100,
+    "Parked car chance",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Loot",
+    "integer",
+    100,
+    0,
+    200,
+    "Useful container supplies",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Stories",
+    "integer",
+    100,
+    0,
+    100,
+    "Loose objects and readable notes",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "Town_Overgrowth",
+    "integer",
+    25,
+    0,
+    100,
+    "Ground overgrowth",
+    "Clumped weeds and vegetation outside. Ground dirt is never scattered through upper interiors. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_Vines",
+    "integer",
+    18,
+    0,
+    100,
+    "Exterior climbing vines",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_VineHeight",
+    "integer",
+    3,
+    1,
+    12,
+    "Maximum vine reach in native levels",
+    "Vines grow upward from a ground-level exterior root and stay on matching walls. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_Decay",
+    "integer",
+    15,
+    0,
+    100,
+    "Wall and indoor floor wear",
+    "Cracks, worn finishes and appropriate indoor damage; no soil on upper floors. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_StreetWear",
+    "integer",
+    15,
+    0,
+    100,
+    "Street cracks and patching",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_Trash",
+    "integer",
+    10,
+    0,
+    100,
+    "Indoor litter and discarded belongings",
+    "Paper, clothing and rubbish, placed in pockets outside walkways; strongest near services and alleys. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_BarricadedBuildings",
+    "integer",
+    5,
+    0,
+    100,
+    "Buildings with boarded windows",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_BarricadeCoverage",
+    "integer",
+    35,
+    0,
+    100,
+    "Windows boarded in those buildings",
+    "Doors, stairs, balcony exits and rooftop access stay usable. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_BrokenWindows",
+    "integer",
+    6,
+    0,
+    100,
+    "Broken windows",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_BrokenFurniture",
+    "integer",
+    4,
+    0,
+    100,
+    "Damaged or missing furniture groups",
+    "Whole assemblies are removed or replaced with native damaged remnants, never random halves. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_BurnedBuildings",
+    "integer",
+    0,
+    0,
+    100,
+    "Buildings with old fire damage",
+    "Creates cold, charred architecture, not active fires. Stairs and essential circulation stay intact. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_FullyBurned",
+    "integer",
+    20,
+    0,
+    100,
+    "Burned buildings that are fully charred",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_PartialBurn",
+    "integer",
+    35,
+    0,
+    100,
+    "Spread of partial fire damage",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_Vermin",
+    "integer",
+    8,
+    0,
+    100,
+    "Buildings with rats or mice",
+    "Once-only native animals near ground-floor service rooms, bins or alleys. No upper-floor animal scatter. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_VerminMax",
+    "integer",
+    3,
+    1,
+    8,
+    "Maximum vermin per affected building",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear"
+  ],
+  [
+    "Town_VerminKind",
+    "enum",
+    1,
+    1,
+    3,
+    "Vermin species",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town wear",
+    [
+      "Rats and mice",
+      "Rats",
+      "Mice"
+    ]
+  ],
+  [
+    "Town_Zombies",
+    "enum",
+    2,
+    1,
+    4,
+    "Zombie density",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life",
+    [
+      "None",
+      "Quiet",
+      "Ordinary",
+      "Crowded"
+    ]
+  ],
+  [
+    "Town_CalmRadius",
+    "integer",
+    160,
+    32,
+    512,
+    "Calm starting radius",
+    "Used automatically as unexplored neighborhoods are generated. Structural settings are frozen when this save first starts. Town choices apply to new saves.",
+    "Town life"
+  ],
+  [
+    "TownShape",
+    "enum",
+    2,
+    1,
+    2,
+    "Town outline",
+    "Irregular towns taper by whole blocks, preserving buildings and connected neighborhoods. Rectangular keeps the original city footprint. New-world choice.",
+    "Towns",
+    [
+      "Rectangular (original)",
+      "Irregular neighborhoods"
+    ]
+  ],
+  [
+    "TownEdgeVariation",
+    "double",
+    0.55,
+    0,
+    1,
+    "Town edge variation",
+    "Changes bays and lobes in irregular town boundaries. Blocks remain intact and connected to the starting junction.",
+    "Towns"
+  ],
+  [
+    "RoadEarthworks",
+    "boolean",
+    true,
+    null,
+    null,
+    "Construct and landscape roads",
+    "Cut/fill the relief field, fill water beneath roadbeds, clear vegetation and create shoulders. Painted roads become continuous. Failed survey detours use a constructed connection. Off preserves the original terrain-limited behavior. Visible in Viewpoint Hills; movement and collision remain flat.",
+    "Roads"
+  ],
+  [
+    "RoadShoulder",
+    "integer",
+    2,
+    0,
+    8,
+    "Cleared road shoulder (tiles)",
+    "Prepare this much ground beyond the travelled road surface. Keeps trees and brush out of the road edge.",
+    "Roads"
+  ],
+  [
+    "EarthworkBlend",
+    "integer",
+    8,
+    2,
+    24,
+    "Earthwork blend distance (tiles)",
+    "Ease prepared roadbeds and lot pads into the surrounding relief field.",
+    "Roads"
+  ],
+  [
+    "LotEarthworks",
+    "boolean",
+    true,
+    null,
+    null,
+    "Prepare and level lot sites",
+    "Prepare dry, level foundations for drawn building sites and communal town interiors. Does not enable automatic ruin lots. Existing drawn foundation-height settings remain when this is off.",
+    "Lots"
+  ],
+  [
+    "LotApron",
+    "integer",
+    3,
+    1,
+    12,
+    "Prepared lot apron (tiles)",
+    "Dry, cleared margin around a lot foundation. Roads keep their own surface and shoulders.",
+    "Lots"
+  ],
+  [
+    "TownLinkStyle",
+    "enum",
+    2,
+    1,
+    2,
+    "Roads between towns",
+    "Bending routes survey hills and water between fixed town approaches. Regional junctions remain connected. Existing saves retain their routes.",
+    "Towns",
+    [
+      "Straight grid (original)",
+      "Surveyed bends"
+    ]
+  ],
+  [
+    "TownLinkBend",
+    "double",
+    0.65,
+    0,
+    1,
+    "Connecting road bend",
+    "How far connecting roads may leave their straight corridor. Zero keeps straight connections. Routes preserve town street approaches.",
+    "Towns"
+  ],
+  [
+    "CompactTownReservations",
+    "boolean",
+    true,
+    null,
+    null,
+    "Smaller drawn-building reservations",
+    "Reserve only town blocks touched by a drawn building and its clearance, instead of entire 256-tile cells. Blocks remain indivisible to protect neighboring buildings.",
+    "Towns"
+  ],
+  [
+    "Town_ParcelVariation",
+    "integer",
+    65,
+    0,
+    100,
+    "Lot size variation",
+    "Vary frontage and depth within each block while preserving minimum house space and lot counts. Zero retains equal parcels. New-world choice.",
+    "Town lots"
+  ],
+  [
+    "Town_AccessCheck",
+    "enum",
+    2,
+    1,
+    2,
+    "Check finished access",
+    "Before placing new geometry, check openable doors, rooms, stairs, balconies and finished public paths. Failed blocks are skipped and logged. Does not inspect or alter existing player buildings.",
+    "Town lots",
+    [
+      "Original planning only",
+      "Inspect finished plans"
+    ]
+  ],
+  [
+    "Town_FarmLayout",
+    "enum",
+    2,
+    1,
+    2,
+    "Farm layout",
+    "Working farms have planted beds, service paths, a farm shed, supply yard and optional gated pasture. Existing saves retain their original farms.",
+    "Town lots",
+    [
+      "Original garden plots",
+      "Working communal farms"
+    ]
+  ],
+  [
+    "Town_FarmDensity",
+    "integer",
+    95,
+    25,
+    100,
+    "Crop row fullness",
+    "Percentage of crop positions planted in working farm beds. Beds share one crop each; paths remain clear. Up to 512 plants per farm.",
+    "Town lots"
+  ],
+  [
+    "Town_Character",
+    "enum",
+    2,
+    1,
+    2,
+    "Neighborhood character",
+    "Coordinate buildings, yards and communal activities with a local theme. Original preserves the earlier independent choices.",
+    "Town life",
+    [
+      "Original independent choices",
+      "Shared neighborhood character"
+    ]
+  ],
+  [
+    "Town_Theme",
+    "enum",
+    1,
+    1,
+    7,
+    "Neighborhood identity",
+    "Mixed assigns each neighborhood an identity. Choose one identity to use throughout the world.",
+    "Town life",
+    [
+      "Mixed neighborhoods",
+      "Artists",
+      "Gardeners",
+      "Makers",
+      "Musicians",
+      "Hosts",
+      "Readers"
+    ]
+  ],
+  [
+    "Town_Eccentricity",
+    "integer",
+    55,
+    0,
+    100,
+    "Eccentricity",
+    "More individual material choices and balcony opportunities within a neighborhood. Requires shared neighborhood character.",
+    "Town life"
+  ],
+  [
+    "Town_Consistency",
+    "integer",
+    75,
+    0,
+    100,
+    "Architectural consistency",
+    "Chance of using the local facade and floor palette when materials are set to mixed. Explicit material choices remain in control.",
+    "Town life"
+  ],
+  [
+    "Town_CommunalSpace",
+    "integer",
+    20,
+    0,
+    100,
+    "Communal space",
+    "Encourages shared courtyards, gathering rooms and small public gardens. Residential floors retain private bedrooms.",
+    "Town life"
+  ],
+  [
+    "Town_Greenery",
+    "integer",
+    65,
+    0,
+    100,
+    "Neighborhood greenery",
+    "Scales existing tree and planting amounts. Existing zero amounts remain zero. Requires shared neighborhood character.",
+    "Town life"
+  ],
+  [
+    "Town_Maintenance",
+    "integer",
+    80,
+    0,
+    100,
+    "Neighborhood maintenance",
+    "Higher values reduce configured grime, litter, damaged furniture and street wear. Low maintenance increases wear; zero base amounts stay zero.",
+    "Town life"
+  ],
+  [
+    "Town_StreetPattern",
+    "enum",
+    2,
+    1,
+    3,
+    "Streets inside towns",
+    "Keep main approaches and periodic through streets, with quieter local lanes or pedestrian connections between them. The underlying block grid remains.",
+    "Town lots",
+    [
+      "Original equal streets",
+      "Main streets and lanes",
+      "Main streets and walking lanes"
+    ]
+  ],
+  [
+    "Town_CourtyardGroups",
+    "integer",
+    8,
+    0,
+    100,
+    "Courtyard building groups",
+    "Chance of a paired or U-shaped compound on a sufficiently large non-farm lot. Smaller lots may use a cottage court. Wings keep independent stairs and private rooms.",
+    "Town lots"
+  ],
+  [
+    "Town_LandmarkEvery",
+    "integer",
+    18,
+    0,
+    100,
+    "Roughly one destination in every N lots (0 disables)",
+    "Special communal destinations include galleries, libraries, rehearsal halls, repair workshops and food halls. Farms take priority.",
+    "Town lots"
+  ],
+  [
+    "Town_Growth",
+    "integer",
+    55,
+    0,
+    100,
+    "Town center gradient",
+    "Favor more lots near the center and larger gardens and farms near the edge, within your lot-count limits. Zero keeps independent block choices.",
+    "Town lots"
+  ],
+  [
+    "Town_Additions",
+    "integer",
+    15,
+    0,
+    100,
+    "Connected building additions",
+    "Chance of a single-storey workshop, studio or shared room attached through an interior door when the parcel has room. Zero disables additions.",
+    "Town buildings"
+  ],
+  [
+    "Town_Architecture",
+    "enum",
+    2,
+    1,
+    2,
+    "Coordinated architectural details",
+    "Use matching exterior doors, supported entrance canopies and complete gabled roofs on new wings and farm sheds.",
+    "Town materials",
+    [
+      "Original behavior",
+      "Enabled"
+    ]
+  ],
+  [
+    "Town_FarmVariety",
+    "enum",
+    2,
+    1,
+    2,
+    "Farm variety",
+    "Add grain fields, tree nurseries and larger farm buildings to working farms.",
+    "Town lots",
+    [
+      "Original behavior",
+      "Enabled"
+    ]
+  ],
+  [
+    "Town_MergeFarms",
+    "integer",
+    35,
+    0,
+    100,
+    "Join neighboring farm plots",
+    "Chance to extend a farm into the next compatible plot in the same row. Joined plots count toward the original allocation.",
+    "Town lots"
+  ],
+  [
+    "Town_NatureTrails",
+    "integer",
+    65,
+    0,
+    100,
+    "Woodland trails and streams",
+    "Chance for a nature block to use winding trails, a stream or lakeside route, a clearing and a footbridge.",
+    "Town lots"
+  ],
+  [
+    "Town_LocalStories",
+    "enum",
+    2,
+    1,
+    2,
+    "Connected neighborhood notes",
+    "Notes reference real reachable places in the same generated block. Depends on the Stories amount.",
+    "Town life",
+    [
+      "Original behavior",
+      "Enabled"
+    ]
+  ],
+  [
+    "Town_RepairAccess",
+    "enum",
+    2,
+    1,
+    2,
+    "Repair planned access",
+    "Try relocating complete furniture groups, restoring planned doors and opening fence crossings before skipping a failed plan. Never edits existing world objects.",
+    "Town lots",
+    [
+      "Original behavior",
+      "Enabled"
+    ]
+  ],
+  [
+    "Town_InteriorPolish",
+    "enum",
+    2,
+    1,
+    2,
+    "Coordinated interiors",
+    "Use complete furniture groups, inward-facing seating, usable work areas, matching kitchen cabinets and room-specific decorations. Older saved recipes retain their original layouts.",
+    "Town life",
+    [
+      "Original behavior",
+      "Enabled"
+    ]
+  ],
+  [
+    "Town_SpaceUse",
+    "enum",
+    2,
+    1,
+    2,
+    "Use of spare floor space",
+    "Shared spaces gives surplus room-sized areas a communal purpose and furnishes large public rooms in usable groups. Private room counts and clear corridors are retained. New worlds only.",
+    "Town buildings",
+    [
+      "Original halls",
+      "Shared spaces"
+    ]
+  ],
+  [
+    "Town_UtilityLines",
+    "enum",
+    2,
+    1,
+    3,
+    "Street utilities",
+    "Supported spans uses complete posts and only connects clear runs between posts. Decorative, not an electricity simulation. Off omits overhead fixtures. New worlds only.",
+    "Town life",
+    [
+      "Original layout",
+      "Supported spans",
+      "Off"
+    ]
+  ],
+  [
+    "Town_FamilyLayouts",
+    "enum",
+    2,
+    1,
+    2,
+    "Building layouts",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Original porch houses and corner shop houses; courtyard homes face their shared garden. Extreme room constraints use the flexible layout. Older worlds retain their previous layouts.",
+    "Town buildings",
+    [
+      "Flexible commons",
+      "Porches, shops and courtyards"
+    ]
+  ],
+  [
+    "Town_PorchShare",
+    "integer",
+    55,
+    0,
+    100,
+    "Porch houses (%)",
+    "Communal style only. Separate buildings fit essential rooms to their purpose and footprint. Share of ordinary family buildings with a recessed front porch and private rear wing. Remaining buildings use corner shop plans.",
+    "Town buildings"
+  ],
+  [
+    "Hamlets",
+    "boolean",
+    true,
+    null,
+    null,
+    "Roadside hamlets",
+    "Small loose settlements along town connecting roads, on suitable dry gentle terrain. Requires towns and connecting roads. New worlds only.",
+    "Towns"
+  ],
+  [
+    "HamletFrequency",
+    "double",
+    0.55,
+    0,
+    1,
+    "Hamlet frequency",
+    "Chance to consider a small settlement along each regional road connection. Water, steep terrain and drawn buildings can rule a site out.",
+    "Towns"
+  ],
+  [
+    "Town_HamletHomes",
+    "integer",
+    4,
+    2,
+    6,
+    "Homes per hamlet",
+    "Target number of homes. Road shape, building sizes and clear paths can reduce this count. Hamlets do not add a town street grid.",
+    "Towns"
+  ]
+]

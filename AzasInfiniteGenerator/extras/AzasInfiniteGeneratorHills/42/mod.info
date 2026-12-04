@@ -1,0 +1,13 @@
+name=Aza's Infinite Generator - Viewpoint Hills
+id=AzakaelaAzasInfiniteGeneratorHills
+author=Azakaela Redfire
+modversion=0.14.0
+poster=poster.png
+category=Framework
+description=Visible hills for Aza's Infinite Generator and Viewpoint. Shares constructed roads and level building sites with the generator. Raises scenery, models, lights and camera together. Movement and collision still use the flat game grid. Requires the combined generator, Viewpoint and ZombieBuddy; use Viewpoint 3D with a supported native shader pack.
+require=\AzakaelaAzasInfiniteGenerator,\Viewpoint,\ZombieBuddy
+versionMin=42.21
+versionMax=42.21
+javaJarFile=media/java/client/AzasInfiniteGeneratorHills.jar
+javaPkgName=azasgeneratorhills
+ZBVersionMin=2.3.0
